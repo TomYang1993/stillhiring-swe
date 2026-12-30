@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T22:13:36Z",
+"updated": "2026-12-30T06:28:46Z",
 "companies": [
 {
 "id": "recRm2wApwyDqDwpl",
@@ -105,6 +105,12 @@
 "city": "Montreal",
 "swe_flag": true,
 "errors": [
+"greenhouse/lightspeedcommerce: HTTP Error 404: Not Found",
+"ashby/lightspeedcommerce: HTTP Error 404: Not Found",
+"lever/lightspeedcommerce: HTTP Error 404: Not Found",
+"greenhouse/lightspeed-commerce: HTTP Error 404: Not Found",
+"ashby/lightspeed-commerce: HTTP Error 404: Not Found",
+"lever/lightspeed-commerce: HTTP Error 404: Not Found",
 "greenhouse/lightspeedhq: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -122,12 +128,13 @@
 "employees": 8544,
 "city": "Menlo Park",
 "swe_flag": true,
-"status": "ok",
-"ats": "workday",
-"slug": "genesys.wd1.myworkdayjobs.com/Genesys",
-"how": "listed",
-"total": 40,
-"swe_us": 7
+"errors": [
+"workday/genesys.wd1.myworkdayjobs.com/Genesys: HTTP Error 429: Too Many Requests",
+"greenhouse/genesys: HTTP Error 404: Not Found",
+"ashby/genesys: HTTP Error 404: Not Found",
+"lever/genesys: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recHz5WUF00Z52Cjd",
@@ -362,7 +369,7 @@
 "ats": "ashby",
 "slug": "gorgias",
 "how": "listed",
-"total": 22,
+"total": 21,
 "swe_us": 0
 },
 {
@@ -520,7 +527,7 @@
 "ats": "greenhouse",
 "slug": "samsara",
 "how": "guessed",
-"total": 314,
+"total": 315,
 "swe_us": 18
 },
 {
@@ -563,9 +570,6 @@
 "city": "Edmonton",
 "swe_flag": true,
 "errors": [
-"greenhouse/jobber-software: HTTP Error 404: Not Found",
-"ashby/jobber-software: HTTP Error 404: Not Found",
-"lever/jobber-software: HTTP Error 404: Not Found",
 "greenhouse/jobber: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -932,6 +936,14 @@
 "employees": 500,
 "city": "Sunnyvale",
 "swe_flag": true,
+"errors": [
+"greenhouse/tidbpoweredbypingcap: HTTP Error 404: Not Found",
+"ashby/tidbpoweredbypingcap: HTTP Error 404: Not Found",
+"lever/tidbpoweredbypingcap: HTTP Error 404: Not Found",
+"greenhouse/tidb-powered-by-pingcap: HTTP Error 404: Not Found",
+"ashby/tidb-powered-by-pingcap: HTTP Error 404: Not Found",
+"lever/tidb-powered-by-pingcap: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "pingcap",
@@ -947,7 +959,6 @@
 "employees": 1709,
 "city": "Johns Creek",
 "swe_flag": false,
-"page_error": "HTTP Error 403: Forbidden",
 "status": "ok",
 "ats": "greenhouse",
 "slug": "beyondtrust",
@@ -1023,10 +1034,14 @@
 "employees": 206,
 "city": "Phoenix",
 "swe_flag": true,
+"page_error": "HTTP Error 403: Forbidden",
+"errors": [
+"greenhouse/virtuous: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "ashby",
 "slug": "virtuous",
-"how": "page",
+"how": "guessed",
 "total": 8,
 "swe_us": 2
 },
@@ -1102,7 +1117,7 @@
 "ats": "greenhouse",
 "slug": "justworks",
 "how": "page",
-"total": 88,
+"total": 87,
 "swe_us": 11
 },
 {
@@ -1198,15 +1213,15 @@
 "swe_flag": false,
 "errors": [
 "workday/hpe.wd5.myworkdayjobs.com/Jobsathpe: HTTP Error 429: Too Many Requests",
-"greenhouse/hpe: HTTP Error 404: Not Found",
-"ashby/hpe: HTTP Error 404: Not Found",
-"lever/hpe: HTTP Error 404: Not Found",
 "greenhouse/juniper-networks: HTTP Error 404: Not Found",
 "ashby/juniper-networks: HTTP Error 404: Not Found",
 "lever/juniper-networks: HTTP Error 404: Not Found",
 "greenhouse/junipernetworks: HTTP Error 404: Not Found",
 "ashby/junipernetworks: HTTP Error 404: Not Found",
-"lever/junipernetworks: HTTP Error 404: Not Found"
+"lever/junipernetworks: HTTP Error 404: Not Found",
+"greenhouse/hpe: HTTP Error 404: Not Found",
+"ashby/hpe: HTTP Error 404: Not Found",
+"lever/hpe: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -1353,12 +1368,12 @@
 "swe_flag": false,
 "errors": [
 "rippling/unily: HTTP Error 403: Forbidden",
-"greenhouse/ats: HTTP Error 404: Not Found",
-"ashby/ats: HTTP Error 404: Not Found",
-"lever/ats: HTTP Error 404: Not Found",
 "greenhouse/unily: HTTP Error 404: Not Found",
 "ashby/unily: HTTP Error 404: Not Found",
-"lever/unily: HTTP Error 404: Not Found"
+"lever/unily: HTTP Error 404: Not Found",
+"greenhouse/ats: HTTP Error 404: Not Found",
+"ashby/ats: HTTP Error 404: Not Found",
+"lever/ats: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -1549,10 +1564,10 @@
 "swe_flag": true,
 "errors": [
 "lever/cority: HTTP Error 404: Not Found",
-"greenhouse/lever: HTTP Error 404: Not Found",
-"ashby/lever: HTTP Error 404: Not Found",
 "greenhouse/cority: HTTP Error 404: Not Found",
-"ashby/cority: HTTP Error 404: Not Found"
+"ashby/cority: HTTP Error 404: Not Found",
+"greenhouse/lever: HTTP Error 404: Not Found",
+"ashby/lever: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -1661,8 +1676,8 @@
 "ats": "greenhouse",
 "slug": "toast",
 "how": "listed",
-"total": 297,
-"swe_us": 17
+"total": 298,
+"swe_us": 18
 },
 {
 "id": "reclDTY3tgkXJIs0Q",
@@ -1676,12 +1691,12 @@
 "greenhouse/marcotechnologies: HTTP Error 404: Not Found",
 "ashby/marcotechnologies: HTTP Error 404: Not Found",
 "lever/marcotechnologies: HTTP Error 404: Not Found",
-"greenhouse/marconet: HTTP Error 404: Not Found",
-"ashby/marconet: HTTP Error 404: Not Found",
-"lever/marconet: HTTP Error 404: Not Found",
 "greenhouse/marco-technologies: HTTP Error 404: Not Found",
 "ashby/marco-technologies: HTTP Error 404: Not Found",
-"lever/marco-technologies: HTTP Error 404: Not Found"
+"lever/marco-technologies: HTTP Error 404: Not Found",
+"greenhouse/marconet: HTTP Error 404: Not Found",
+"ashby/marconet: HTTP Error 404: Not Found",
+"lever/marconet: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -1726,12 +1741,12 @@
 "swe_flag": false,
 "errors": [
 "rippling/fieldpulse: HTTP Error 403: Forbidden",
-"greenhouse/fieldpulse: HTTP Error 404: Not Found",
-"ashby/fieldpulse: HTTP Error 404: Not Found",
-"lever/fieldpulse: HTTP Error 404: Not Found",
 "greenhouse/ats: HTTP Error 404: Not Found",
 "ashby/ats: HTTP Error 404: Not Found",
-"lever/ats: HTTP Error 404: Not Found"
+"lever/ats: HTTP Error 404: Not Found",
+"greenhouse/fieldpulse: HTTP Error 404: Not Found",
+"ashby/fieldpulse: HTTP Error 404: Not Found",
+"lever/fieldpulse: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -1792,7 +1807,7 @@
 "ats": "greenhouse",
 "slug": "anthropic",
 "how": "page",
-"total": 737,
+"total": 735,
 "swe_us": 131
 },
 {
@@ -1901,7 +1916,7 @@
 "ats": "lever",
 "slug": "lyrahealth",
 "how": "listed",
-"total": 421,
+"total": 422,
 "swe_us": 6
 },
 {
@@ -1928,11 +1943,6 @@
 "employees": 1145,
 "city": "Waltham",
 "swe_flag": false,
-"errors": [
-"greenhouse/constant-contact: HTTP Error 404: Not Found",
-"ashby/constant-contact: HTTP Error 404: Not Found",
-"lever/constant-contact: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "constantcontact",
@@ -1964,12 +1974,12 @@
 "city": "VAST",
 "swe_flag": true,
 "errors": [
-"greenhouse/vast-data: HTTP Error 404: Not Found",
-"ashby/vast-data: HTTP Error 404: Not Found",
-"lever/vast-data: HTTP Error 404: Not Found",
 "greenhouse/vastdata: HTTP Error 404: Not Found",
 "ashby/vastdata: HTTP Error 404: Not Found",
-"lever/vastdata: HTTP Error 404: Not Found"
+"lever/vastdata: HTTP Error 404: Not Found",
+"greenhouse/vast-data: HTTP Error 404: Not Found",
+"ashby/vast-data: HTTP Error 404: Not Found",
+"lever/vast-data: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -2045,9 +2055,6 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
-"greenhouse/redpandadata: HTTP Error 404: Not Found",
-"ashby/redpandadata: HTTP Error 404: Not Found",
-"lever/redpandadata: HTTP Error 404: Not Found",
 "greenhouse/redpanda: HTTP Error 404: Not Found",
 "ashby/redpanda: HTTP Error 404: Not Found",
 "lever/redpanda: HTTP Error 404: Not Found",
@@ -2098,12 +2105,13 @@
 "employees": 4309,
 "city": "New York",
 "swe_flag": true,
-"status": "ok",
-"ats": "workday",
-"slug": "sprinklr.wd1.myworkdayjobs.com/careers",
-"how": "listed",
-"total": 16,
-"swe_us": 0
+"errors": [
+"workday/sprinklr.wd1.myworkdayjobs.com/careers: HTTP Error 429: Too Many Requests",
+"greenhouse/sprinklr: HTTP Error 404: Not Found",
+"ashby/sprinklr: HTTP Error 404: Not Found",
+"lever/sprinklr: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recos5duV0SlAO3LN",
@@ -2144,12 +2152,6 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
-"greenhouse/ownercom: HTTP Error 404: Not Found",
-"ashby/ownercom: HTTP Error 404: Not Found",
-"lever/ownercom: HTTP Error 404: Not Found",
-"greenhouse/owner-com: HTTP Error 404: Not Found",
-"ashby/owner-com: HTTP Error 404: Not Found",
-"lever/owner-com: HTTP Error 404: Not Found",
 "greenhouse/owner: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -2383,12 +2385,12 @@
 "swe_flag": true,
 "errors": [
 "workday/flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware: HTTP Error 429: Too Many Requests",
-"greenhouse/flexera: HTTP Error 404: Not Found",
-"ashby/flexera: HTTP Error 404: Not Found",
-"lever/flexera: HTTP Error 404: Not Found",
 "greenhouse/flexerasoftware: HTTP Error 404: Not Found",
 "ashby/flexerasoftware: HTTP Error 404: Not Found",
-"lever/flexerasoftware: HTTP Error 404: Not Found"
+"lever/flexerasoftware: HTTP Error 404: Not Found",
+"greenhouse/flexera: HTTP Error 404: Not Found",
+"ashby/flexera: HTTP Error 404: Not Found",
+"lever/flexera: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -2402,8 +2404,6 @@
 "swe_flag": true,
 "errors": [
 "lever/secureframe: HTTP Error 404: Not Found",
-"greenhouse/lever: HTTP Error 404: Not Found",
-"ashby/lever: HTTP Error 404: Not Found",
 "greenhouse/secureframe: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -2526,12 +2526,13 @@
 "employees": 15353,
 "city": "San Francisco",
 "swe_flag": true,
-"status": "ok",
-"ats": "workday",
-"slug": "autodesk.wd1.myworkdayjobs.com/Ext",
-"how": "listed",
-"total": 1,
-"swe_us": 0
+"errors": [
+"workday/autodesk.wd1.myworkdayjobs.com/Ext: HTTP Error 429: Too Many Requests",
+"greenhouse/autodesk: HTTP Error 404: Not Found",
+"ashby/autodesk: HTTP Error 404: Not Found",
+"lever/autodesk: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recTF0XagBQa5xTeB",
@@ -2571,11 +2572,6 @@
 "employees": 1901,
 "city": "Lehi",
 "swe_flag": true,
-"errors": [
-"greenhouse/digicert-inc-: HTTP Error 404: Not Found",
-"ashby/digicert-inc-: HTTP Error 404: Not Found",
-"lever/digicert-inc-: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "digicert",
@@ -2643,7 +2639,7 @@
 "ats": "ashby",
 "slug": "tapcart",
 "how": "page",
-"total": 3,
+"total": 4,
 "swe_us": 0
 },
 {
@@ -2893,8 +2889,8 @@
 "ats": "greenhouse",
 "slug": "zoominfo",
 "how": "guessed",
-"total": 69,
-"swe_us": 8
+"total": 70,
+"swe_us": 9
 },
 {
 "id": "rec5VMpWQYZYPq2sb",
@@ -2908,7 +2904,7 @@
 "ats": "greenhouse",
 "slug": "hellofresh",
 "how": "listed",
-"total": 321,
+"total": 323,
 "swe_us": 3
 },
 {
@@ -3047,8 +3043,8 @@
 "ats": "greenhouse",
 "slug": "butterflynetwork",
 "how": "page",
-"total": 17,
-"swe_us": 6
+"total": 13,
+"swe_us": 3
 },
 {
 "id": "rechwCe9BOClzjLWL",
@@ -3149,12 +3145,12 @@
 "city": "Bonn",
 "swe_flag": false,
 "errors": [
-"greenhouse/sap: HTTP Error 404: Not Found",
-"ashby/sap: HTTP Error 404: Not Found",
-"lever/sap: HTTP Error 404: Not Found",
 "greenhouse/sapleanix: HTTP Error 404: Not Found",
 "ashby/sapleanix: HTTP Error 404: Not Found",
 "lever/sapleanix: HTTP Error 404: Not Found",
+"greenhouse/sap: HTTP Error 404: Not Found",
+"ashby/sap: HTTP Error 404: Not Found",
+"lever/sap: HTTP Error 404: Not Found",
 "greenhouse/sap-leanix: HTTP Error 404: Not Found",
 "ashby/sap-leanix: HTTP Error 404: Not Found",
 "lever/sap-leanix: HTTP Error 404: Not Found"
@@ -3215,15 +3211,15 @@
 "city": "Toronto",
 "swe_flag": true,
 "errors": [
-"greenhouse/venasolutions: HTTP Error 404: Not Found",
-"ashby/venasolutions: HTTP Error 404: Not Found",
-"lever/venasolutions: HTTP Error 404: Not Found",
 "greenhouse/lifeatvena: HTTP Error 404: Not Found",
 "ashby/lifeatvena: HTTP Error 404: Not Found",
 "lever/lifeatvena: HTTP Error 404: Not Found",
 "greenhouse/vena-solutions: HTTP Error 404: Not Found",
 "ashby/vena-solutions: HTTP Error 404: Not Found",
-"lever/vena-solutions: HTTP Error 404: Not Found"
+"lever/vena-solutions: HTTP Error 404: Not Found",
+"greenhouse/venasolutions: HTTP Error 404: Not Found",
+"ashby/venasolutions: HTTP Error 404: Not Found",
+"lever/venasolutions: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -3361,12 +3357,12 @@
 "city": "Irvine",
 "swe_flag": true,
 "errors": [
-"greenhouse/planet-dds: HTTP Error 404: Not Found",
-"ashby/planet-dds: HTTP Error 404: Not Found",
-"lever/planet-dds: HTTP Error 404: Not Found",
 "greenhouse/planetdds: HTTP Error 404: Not Found",
 "ashby/planetdds: HTTP Error 404: Not Found",
-"lever/planetdds: HTTP Error 404: Not Found"
+"lever/planetdds: HTTP Error 404: Not Found",
+"greenhouse/planet-dds: HTTP Error 404: Not Found",
+"ashby/planet-dds: HTTP Error 404: Not Found",
+"lever/planet-dds: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -3414,6 +3410,8 @@
 "swe_flag": true,
 "errors": [
 "lever/livechatinc: HTTP Error 404: Not Found",
+"greenhouse/lever: HTTP Error 404: Not Found",
+"ashby/lever: HTTP Error 404: Not Found",
 "greenhouse/text: HTTP Error 404: Not Found",
 "ashby/text: HTTP Error 404: Not Found"
 ],
@@ -3464,12 +3462,12 @@
 "swe_flag": true,
 "errors": [
 "workday/clarioclinical.wd1.myworkdayjobs.com/clarioclinical_careers: HTTP Error 429: Too Many Requests",
-"greenhouse/clario: HTTP Error 404: Not Found",
-"ashby/clario: HTTP Error 404: Not Found",
-"lever/clario: HTTP Error 404: Not Found",
 "greenhouse/clarioclinical: HTTP Error 404: Not Found",
 "ashby/clarioclinical: HTTP Error 404: Not Found",
-"lever/clarioclinical: HTTP Error 404: Not Found"
+"lever/clarioclinical: HTTP Error 404: Not Found",
+"greenhouse/clario: HTTP Error 404: Not Found",
+"ashby/clario: HTTP Error 404: Not Found",
+"lever/clario: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -3556,19 +3554,12 @@
 "employees": 8660,
 "city": "Hamilton",
 "swe_flag": true,
-"errors": [
-"workday/theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers: HTTP Error 429: Too Many Requests",
-"greenhouse/apexgroup: HTTP Error 404: Not Found",
-"ashby/apexgroup: HTTP Error 404: Not Found",
-"lever/apexgroup: HTTP Error 404: Not Found",
-"greenhouse/theapexgroup: HTTP Error 404: Not Found",
-"ashby/theapexgroup: HTTP Error 404: Not Found",
-"lever/theapexgroup: HTTP Error 404: Not Found",
-"greenhouse/apex-group: HTTP Error 404: Not Found",
-"ashby/apex-group: HTTP Error 404: Not Found",
-"lever/apex-group: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers",
+"how": "listed",
+"total": 10,
+"swe_us": 3
 },
 {
 "id": "recMQbDePSyE0MFwq",
@@ -3610,15 +3601,15 @@
 "swe_flag": true,
 "errors": [
 "workday/relx.wd3.myworkdayjobs.com/LexisNexisLegal: HTTP Error 429: Too Many Requests",
+"greenhouse/lexisnexisuk: HTTP Error 404: Not Found",
+"ashby/lexisnexisuk: HTTP Error 404: Not Found",
+"lever/lexisnexisuk: HTTP Error 404: Not Found",
 "greenhouse/lexisnexis-uk: HTTP Error 404: Not Found",
 "ashby/lexisnexis-uk: HTTP Error 404: Not Found",
 "lever/lexisnexis-uk: HTTP Error 404: Not Found",
 "greenhouse/relx: HTTP Error 404: Not Found",
 "ashby/relx: HTTP Error 404: Not Found",
-"lever/relx: HTTP Error 404: Not Found",
-"greenhouse/lexisnexisuk: HTTP Error 404: Not Found",
-"ashby/lexisnexisuk: HTTP Error 404: Not Found",
-"lever/lexisnexisuk: HTTP Error 404: Not Found"
+"lever/relx: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -3646,6 +3637,11 @@
 "city": "Miami",
 "swe_flag": true,
 "page_error": "HTTP Error 403: Forbidden",
+"errors": [
+"greenhouse/muck-rack: HTTP Error 404: Not Found",
+"ashby/muck-rack: HTTP Error 404: Not Found",
+"lever/muck-rack: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "muckrack",
@@ -3692,15 +3688,15 @@
 "city": "Tel Aviv",
 "swe_flag": true,
 "errors": [
-"greenhouse/monday-com: HTTP Error 404: Not Found",
-"ashby/monday-com: HTTP Error 404: Not Found",
-"lever/monday-com: HTTP Error 404: Not Found",
+"greenhouse/mondaycom: HTTP Error 404: Not Found",
+"ashby/mondaycom: HTTP Error 404: Not Found",
+"lever/mondaycom: HTTP Error 404: Not Found",
 "greenhouse/mondaydotcom: HTTP Error 404: Not Found",
 "ashby/mondaydotcom: HTTP Error 404: Not Found",
 "lever/mondaydotcom: HTTP Error 404: Not Found",
-"greenhouse/mondaycom: HTTP Error 404: Not Found",
-"ashby/mondaycom: HTTP Error 404: Not Found",
-"lever/mondaycom: HTTP Error 404: Not Found"
+"greenhouse/monday-com: HTTP Error 404: Not Found",
+"ashby/monday-com: HTTP Error 404: Not Found",
+"lever/monday-com: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -3882,12 +3878,12 @@
 "employees": 47,
 "city": "Sofia",
 "swe_flag": true,
-"errors": [
-"greenhouse/ontotext: HTTP Error 404: Not Found",
-"ashby/ontotext: HTTP Error 404: Not Found",
-"lever/ontotext: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "bamboohr",
+"slug": "graphwise",
+"how": "page",
+"total": 5,
+"swe_us": 0
 },
 {
 "id": "rec5ABZghZNyDwIsG",
@@ -3901,12 +3897,12 @@
 "greenhouse/teamworkcom: HTTP Error 404: Not Found",
 "ashby/teamworkcom: HTTP Error 404: Not Found",
 "lever/teamworkcom: HTTP Error 404: Not Found",
-"greenhouse/teamwork-com: HTTP Error 404: Not Found",
-"ashby/teamwork-com: HTTP Error 404: Not Found",
-"lever/teamwork-com: HTTP Error 404: Not Found",
 "greenhouse/teamwork: HTTP Error 404: Not Found",
 "ashby/teamwork: HTTP Error 404: Not Found",
-"lever/teamwork: HTTP Error 404: Not Found"
+"lever/teamwork: HTTP Error 404: Not Found",
+"greenhouse/teamwork-com: HTTP Error 404: Not Found",
+"ashby/teamwork-com: HTTP Error 404: Not Found",
+"lever/teamwork-com: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -3929,12 +3925,13 @@
 "employees": 1361,
 "city": "Palo Alto",
 "swe_flag": true,
-"status": "ok",
-"ats": "workday",
-"slug": "intapp.wd1.myworkdayjobs.com/Intapp",
-"how": "listed",
-"total": 18,
-"swe_us": 6
+"errors": [
+"workday/intapp.wd1.myworkdayjobs.com/Intapp: HTTP Error 429: Too Many Requests",
+"greenhouse/intapp: HTTP Error 404: Not Found",
+"ashby/intapp: HTTP Error 404: Not Found",
+"lever/intapp: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recziGMiOd8eAX0k8",
@@ -4098,12 +4095,12 @@
 "city": "Salt Lake City",
 "swe_flag": true,
 "errors": [
-"greenhouse/getdx: HTTP Error 404: Not Found",
-"ashby/getdx: HTTP Error 404: Not Found",
-"lever/getdx: HTTP Error 404: Not Found",
 "greenhouse/dx: HTTP Error 404: Not Found",
 "ashby/dx: HTTP Error 404: Not Found",
-"lever/dx: HTTP Error 404: Not Found"
+"lever/dx: HTTP Error 404: Not Found",
+"greenhouse/getdx: HTTP Error 404: Not Found",
+"ashby/getdx: HTTP Error 404: Not Found",
+"lever/getdx: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4117,15 +4114,15 @@
 "swe_flag": true,
 "errors": [
 "workday/hpe.wd5.myworkdayjobs.com/Jobsathpe: HTTP Error 429: Too Many Requests",
-"greenhouse/hpe: HTTP Error 404: Not Found",
-"ashby/hpe: HTTP Error 404: Not Found",
-"lever/hpe: HTTP Error 404: Not Found",
 "greenhouse/hewlett-packard-enterprise: HTTP Error 404: Not Found",
 "ashby/hewlett-packard-enterprise: HTTP Error 404: Not Found",
 "lever/hewlett-packard-enterprise: HTTP Error 404: Not Found",
 "greenhouse/hewlettpackardenterprise: HTTP Error 404: Not Found",
 "ashby/hewlettpackardenterprise: HTTP Error 404: Not Found",
-"lever/hewlettpackardenterprise: HTTP Error 404: Not Found"
+"lever/hewlettpackardenterprise: HTTP Error 404: Not Found",
+"greenhouse/hpe: HTTP Error 404: Not Found",
+"ashby/hpe: HTTP Error 404: Not Found",
+"lever/hpe: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4262,9 +4259,6 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
-"greenhouse/ashbyhq: HTTP Error 404: Not Found",
-"ashby/ashbyhq: HTTP Error 404: Not Found",
-"lever/ashbyhq: HTTP Error 404: Not Found",
 "greenhouse/ashby: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -4313,16 +4307,11 @@
 "city": "Salt Lake City",
 "swe_flag": false,
 "errors": [
-"breezy/marketing: HTTP Error 404: Not Found",
-"breezy/fp: HTTP Error 400: Bad Request",
-"breezy/perform: HTTP Error 404: Not Found",
-"breezy/developer: HTTP Error 404: Not Found",
-"breezy/status: HTTP Error 404: Not Found",
-"greenhouse/breezy: HTTP Error 404: Not Found",
-"lever/breezy: HTTP Error 404: Not Found",
 "greenhouse/aumni: HTTP Error 404: Not Found",
 "ashby/aumni: HTTP Error 404: Not Found",
-"lever/aumni: HTTP Error 404: Not Found"
+"lever/aumni: HTTP Error 404: Not Found",
+"greenhouse/breezy: HTTP Error 404: Not Found",
+"lever/breezy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4363,12 +4352,12 @@
 "swe_flag": true,
 "errors": [
 "workday/redhat.wd5.myworkdayjobs.com/jobs: HTTP Error 429: Too Many Requests",
-"greenhouse/redhat: HTTP Error 404: Not Found",
-"ashby/redhat: HTTP Error 404: Not Found",
-"lever/redhat: HTTP Error 404: Not Found",
 "greenhouse/red-hat: HTTP Error 404: Not Found",
 "ashby/red-hat: HTTP Error 404: Not Found",
-"lever/red-hat: HTTP Error 404: Not Found"
+"lever/red-hat: HTTP Error 404: Not Found",
+"greenhouse/redhat: HTTP Error 404: Not Found",
+"ashby/redhat: HTTP Error 404: Not Found",
+"lever/redhat: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4481,6 +4470,11 @@
 "employees": 450,
 "city": "Columbia",
 "swe_flag": false,
+"errors": [
+"greenhouse/amaroksecurity: HTTP Error 404: Not Found",
+"ashby/amaroksecurity: HTTP Error 404: Not Found",
+"lever/amaroksecurity: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "amarok",
@@ -4652,12 +4646,12 @@
 "city": "New York",
 "swe_flag": true,
 "errors": [
-"greenhouse/spring-health: HTTP Error 404: Not Found",
-"ashby/spring-health: HTTP Error 404: Not Found",
-"lever/spring-health: HTTP Error 404: Not Found",
 "greenhouse/springhealth: HTTP Error 404: Not Found",
 "ashby/springhealth: HTTP Error 404: Not Found",
-"lever/springhealth: HTTP Error 404: Not Found"
+"lever/springhealth: HTTP Error 404: Not Found",
+"greenhouse/spring-health: HTTP Error 404: Not Found",
+"ashby/spring-health: HTTP Error 404: Not Found",
+"lever/spring-health: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4704,12 +4698,12 @@
 "swe_flag": false,
 "errors": [
 "rippling/black-kite: HTTP Error 403: Forbidden",
-"greenhouse/black-kite: HTTP Error 404: Not Found",
-"ashby/black-kite: HTTP Error 404: Not Found",
-"lever/black-kite: HTTP Error 404: Not Found",
 "greenhouse/blackkite: HTTP Error 404: Not Found",
 "ashby/blackkite: HTTP Error 404: Not Found",
-"lever/blackkite: HTTP Error 404: Not Found"
+"lever/blackkite: HTTP Error 404: Not Found",
+"greenhouse/black-kite: HTTP Error 404: Not Found",
+"ashby/black-kite: HTTP Error 404: Not Found",
+"lever/black-kite: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4863,12 +4857,12 @@
 "city": "Mountain View",
 "swe_flag": true,
 "errors": [
-"greenhouse/moveworks: HTTP Error 404: Not Found",
-"ashby/moveworks: HTTP Error 404: Not Found",
-"lever/moveworks: HTTP Error 404: Not Found",
 "greenhouse/moveworksai: HTTP Error 404: Not Found",
 "ashby/moveworksai: HTTP Error 404: Not Found",
-"lever/moveworksai: HTTP Error 404: Not Found"
+"lever/moveworksai: HTTP Error 404: Not Found",
+"greenhouse/moveworks: HTTP Error 404: Not Found",
+"ashby/moveworks: HTTP Error 404: Not Found",
+"lever/moveworks: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4896,9 +4890,6 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
-"greenhouse/plaid-: HTTP Error 404: Not Found",
-"ashby/plaid-: HTTP Error 404: Not Found",
-"lever/plaid-: HTTP Error 404: Not Found",
 "greenhouse/plaid: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -4917,12 +4908,12 @@
 "city": "Los Angeles",
 "swe_flag": true,
 "errors": [
-"greenhouse/pinterestcareers: HTTP Error 404: Not Found",
-"ashby/pinterestcareers: HTTP Error 404: Not Found",
-"lever/pinterestcareers: HTTP Error 404: Not Found",
 "greenhouse/tvscientific: HTTP Error 404: Not Found",
 "ashby/tvscientific: HTTP Error 404: Not Found",
-"lever/tvscientific: HTTP Error 404: Not Found"
+"lever/tvscientific: HTTP Error 404: Not Found",
+"greenhouse/pinterestcareers: HTTP Error 404: Not Found",
+"ashby/pinterestcareers: HTTP Error 404: Not Found",
+"lever/pinterestcareers: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -4968,12 +4959,12 @@
 "greenhouse/rldatix: HTTP Error 404: Not Found",
 "ashby/rldatix: HTTP Error 404: Not Found",
 "lever/rldatix: HTTP Error 404: Not Found",
-"greenhouse/rldatix-north-america: HTTP Error 404: Not Found",
-"ashby/rldatix-north-america: HTTP Error 404: Not Found",
-"lever/rldatix-north-america: HTTP Error 404: Not Found",
 "greenhouse/rldatixnorthamerica: HTTP Error 404: Not Found",
 "ashby/rldatixnorthamerica: HTTP Error 404: Not Found",
-"lever/rldatixnorthamerica: HTTP Error 404: Not Found"
+"lever/rldatixnorthamerica: HTTP Error 404: Not Found",
+"greenhouse/rldatix-north-america: HTTP Error 404: Not Found",
+"ashby/rldatix-north-america: HTTP Error 404: Not Found",
+"lever/rldatix-north-america: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -5095,12 +5086,12 @@
 "greenhouse/here: HTTP Error 404: Not Found",
 "ashby/here: HTTP Error 404: Not Found",
 "lever/here: HTTP Error 404: Not Found",
-"greenhouse/here-technologies: HTTP Error 404: Not Found",
-"ashby/here-technologies: HTTP Error 404: Not Found",
-"lever/here-technologies: HTTP Error 404: Not Found",
 "greenhouse/heretechnologies: HTTP Error 404: Not Found",
 "ashby/heretechnologies: HTTP Error 404: Not Found",
-"lever/heretechnologies: HTTP Error 404: Not Found"
+"lever/heretechnologies: HTTP Error 404: Not Found",
+"greenhouse/here-technologies: HTTP Error 404: Not Found",
+"ashby/here-technologies: HTTP Error 404: Not Found",
+"lever/here-technologies: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -5216,12 +5207,12 @@
 "swe_flag": true,
 "errors": [
 "workday/wpengine.wd1.myworkdayjobs.com/WP_Engine: HTTP Error 429: Too Many Requests",
-"greenhouse/wp-engine: HTTP Error 404: Not Found",
-"ashby/wp-engine: HTTP Error 404: Not Found",
-"lever/wp-engine: HTTP Error 404: Not Found",
 "greenhouse/wpengine: HTTP Error 404: Not Found",
 "ashby/wpengine: HTTP Error 404: Not Found",
-"lever/wpengine: HTTP Error 404: Not Found"
+"lever/wpengine: HTTP Error 404: Not Found",
+"greenhouse/wp-engine: HTTP Error 404: Not Found",
+"ashby/wp-engine: HTTP Error 404: Not Found",
+"lever/wp-engine: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -5259,19 +5250,12 @@
 "employees": 4239,
 "city": "Atlanta",
 "swe_flag": true,
-"errors": [
-"workday/manh.wd5.myworkdayjobs.com/en-US/External: HTTP Error 429: Too Many Requests",
-"greenhouse/manh: HTTP Error 404: Not Found",
-"ashby/manh: HTTP Error 404: Not Found",
-"lever/manh: HTTP Error 404: Not Found",
-"greenhouse/manhattanassociates: HTTP Error 404: Not Found",
-"ashby/manhattanassociates: HTTP Error 404: Not Found",
-"lever/manhattanassociates: HTTP Error 404: Not Found",
-"greenhouse/manhattan-associates: HTTP Error 404: Not Found",
-"ashby/manhattan-associates: HTTP Error 404: Not Found",
-"lever/manhattan-associates: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "manh.wd5.myworkdayjobs.com/en-US/External",
+"how": "listed",
+"total": 15,
+"swe_us": 2
 },
 {
 "id": "rec3gkoUaGu8CTnip",
@@ -5298,12 +5282,12 @@
 "swe_flag": true,
 "page_error": "HTTP Error 403: Forbidden",
 "errors": [
-"greenhouse/careersatdoordash: HTTP Error 404: Not Found",
-"ashby/careersatdoordash: HTTP Error 404: Not Found",
-"lever/careersatdoordash: HTTP Error 404: Not Found",
 "greenhouse/sevenrooms: HTTP Error 404: Not Found",
 "ashby/sevenrooms: HTTP Error 404: Not Found",
-"lever/sevenrooms: HTTP Error 404: Not Found"
+"lever/sevenrooms: HTTP Error 404: Not Found",
+"greenhouse/careersatdoordash: HTTP Error 404: Not Found",
+"ashby/careersatdoordash: HTTP Error 404: Not Found",
+"lever/careersatdoordash: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -5332,12 +5316,12 @@
 "swe_flag": false,
 "errors": [
 "workday/roberthalf.wd1.myworkdayjobs.com/ProtivitiNA: HTTP Error 429: Too Many Requests",
-"greenhouse/roberthalf: HTTP Error 404: Not Found",
-"ashby/roberthalf: HTTP Error 404: Not Found",
-"lever/roberthalf: HTTP Error 404: Not Found",
 "greenhouse/protiviti: HTTP Error 404: Not Found",
 "ashby/protiviti: HTTP Error 404: Not Found",
-"lever/protiviti: HTTP Error 404: Not Found"
+"lever/protiviti: HTTP Error 404: Not Found",
+"greenhouse/roberthalf: HTTP Error 404: Not Found",
+"ashby/roberthalf: HTTP Error 404: Not Found",
+"lever/roberthalf: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -5371,15 +5355,11 @@
 "employees": 1785,
 "city": "Chicago",
 "swe_flag": true,
-"errors": [
-"greenhouse/sprout-social: HTTP Error 404: Not Found",
-"lever/sprout-social: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "sproutsocial",
 "how": "guessed",
-"total": 23,
+"total": 22,
 "swe_us": 0
 },
 {
@@ -5549,12 +5529,12 @@
 "city": "Waltham",
 "swe_flag": true,
 "errors": [
-"greenhouse/thermo-fisher-scientific: HTTP Error 404: Not Found",
-"ashby/thermo-fisher-scientific: HTTP Error 404: Not Found",
-"lever/thermo-fisher-scientific: HTTP Error 404: Not Found",
 "greenhouse/thermofisherscientific: HTTP Error 404: Not Found",
 "ashby/thermofisherscientific: HTTP Error 404: Not Found",
-"lever/thermofisherscientific: HTTP Error 404: Not Found"
+"lever/thermofisherscientific: HTTP Error 404: Not Found",
+"greenhouse/thermo-fisher-scientific: HTTP Error 404: Not Found",
+"ashby/thermo-fisher-scientific: HTTP Error 404: Not Found",
+"lever/thermo-fisher-scientific: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -5642,6 +5622,9 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
+"greenhouse/incident-io: HTTP Error 404: Not Found",
+"ashby/incident-io: HTTP Error 404: Not Found",
+"lever/incident-io: HTTP Error 404: Not Found",
 "greenhouse/incidentio: HTTP Error 404: Not Found",
 "ashby/incidentio: HTTP Error 404: Not Found",
 "lever/incidentio: HTTP Error 404: Not Found",
@@ -5738,12 +5721,12 @@
 "city": "Santa Clara",
 "swe_flag": true,
 "errors": [
-"greenhouse/eightfold-ai: HTTP Error 404: Not Found",
-"ashby/eightfold-ai: HTTP Error 404: Not Found",
-"lever/eightfold-ai: HTTP Error 404: Not Found",
 "greenhouse/eightfoldai: HTTP Error 404: Not Found",
 "ashby/eightfoldai: HTTP Error 404: Not Found",
-"lever/eightfoldai: HTTP Error 404: Not Found"
+"lever/eightfoldai: HTTP Error 404: Not Found",
+"greenhouse/eightfold-ai: HTTP Error 404: Not Found",
+"ashby/eightfold-ai: HTTP Error 404: Not Found",
+"lever/eightfold-ai: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6098,8 +6081,8 @@
 "ats": "greenhouse",
 "slug": "spacex",
 "how": "guessed",
-"total": 3629,
-"swe_us": 602
+"total": 3631,
+"swe_us": 607
 },
 {
 "id": "recNxsHIzcL3C5Ota",
@@ -6140,15 +6123,15 @@
 "city": "Vancouver",
 "swe_flag": true,
 "errors": [
-"greenhouse/ctoai: HTTP Error 404: Not Found",
-"ashby/ctoai: HTTP Error 404: Not Found",
-"lever/ctoai: HTTP Error 404: Not Found",
 "greenhouse/cto: HTTP Error 404: Not Found",
 "ashby/cto: HTTP Error 404: Not Found",
 "lever/cto: HTTP Error 404: Not Found",
 "greenhouse/cto-ai: HTTP Error 404: Not Found",
 "ashby/cto-ai: HTTP Error 404: Not Found",
-"lever/cto-ai: HTTP Error 404: Not Found"
+"lever/cto-ai: HTTP Error 404: Not Found",
+"greenhouse/ctoai: HTTP Error 404: Not Found",
+"ashby/ctoai: HTTP Error 404: Not Found",
+"lever/ctoai: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6423,12 +6406,12 @@
 "city": "Pleasanton",
 "swe_flag": false,
 "errors": [
-"greenhouse/veevasystems: HTTP Error 404: Not Found",
-"ashby/veevasystems: HTTP Error 404: Not Found",
-"lever/veevasystems: HTTP Error 404: Not Found",
 "greenhouse/veeva-systems: HTTP Error 404: Not Found",
 "ashby/veeva-systems: HTTP Error 404: Not Found",
-"lever/veeva-systems: HTTP Error 404: Not Found"
+"lever/veeva-systems: HTTP Error 404: Not Found",
+"greenhouse/veevasystems: HTTP Error 404: Not Found",
+"ashby/veevasystems: HTTP Error 404: Not Found",
+"lever/veevasystems: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6457,11 +6440,11 @@
 "swe_flag": false,
 "errors": [
 "greenhouse/fundraiseup: HTTP Error 404: Not Found",
+"ashby/fundraiseup: HTTP Error 404: Not Found",
+"lever/fundraiseup: HTTP Error 404: Not Found",
 "greenhouse/fundraise-up: HTTP Error 404: Not Found",
 "ashby/fundraise-up: HTTP Error 404: Not Found",
-"lever/fundraise-up: HTTP Error 404: Not Found",
-"ashby/fundraiseup: HTTP Error 404: Not Found",
-"lever/fundraiseup: HTTP Error 404: Not Found"
+"lever/fundraise-up: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6474,12 +6457,12 @@
 "city": "London",
 "swe_flag": true,
 "errors": [
-"greenhouse/miq-digital: HTTP Error 404: Not Found",
-"ashby/miq-digital: HTTP Error 404: Not Found",
-"lever/miq-digital: HTTP Error 404: Not Found",
 "greenhouse/miq: HTTP Error 404: Not Found",
 "ashby/miq: HTTP Error 404: Not Found",
-"lever/miq: HTTP Error 404: Not Found"
+"lever/miq: HTTP Error 404: Not Found",
+"greenhouse/miq-digital: HTTP Error 404: Not Found",
+"ashby/miq-digital: HTTP Error 404: Not Found",
+"lever/miq-digital: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6612,19 +6595,14 @@
 "city": "Jacksonville",
 "swe_flag": false,
 "errors": [
-"breezy/marketing: HTTP Error 404: Not Found",
-"breezy/fp: HTTP Error 400: Bad Request",
-"breezy/perform: HTTP Error 404: Not Found",
-"breezy/developer: HTTP Error 404: Not Found",
-"breezy/status: HTTP Error 404: Not Found",
+"greenhouse/breezyhr: HTTP Error 404: Not Found",
+"ashby/breezyhr: HTTP Error 404: Not Found",
+"lever/breezyhr: HTTP Error 404: Not Found",
 "greenhouse/breezy-hr: HTTP Error 404: Not Found",
 "ashby/breezy-hr: HTTP Error 404: Not Found",
 "lever/breezy-hr: HTTP Error 404: Not Found",
 "greenhouse/breezy: HTTP Error 404: Not Found",
-"lever/breezy: HTTP Error 404: Not Found",
-"greenhouse/breezyhr: HTTP Error 404: Not Found",
-"ashby/breezyhr: HTTP Error 404: Not Found",
-"lever/breezyhr: HTTP Error 404: Not Found"
+"lever/breezy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6721,11 +6699,11 @@
 "swe_flag": true,
 "errors": [
 "ashby/deel: HTTP Error 404: Not Found",
+"greenhouse/deel: HTTP Error 404: Not Found",
+"lever/deel: HTTP Error 404: Not Found",
 "greenhouse/ashbyhq: HTTP Error 404: Not Found",
 "ashby/ashbyhq: HTTP Error 404: Not Found",
-"lever/ashbyhq: HTTP Error 404: Not Found",
-"greenhouse/deel: HTTP Error 404: Not Found",
-"lever/deel: HTTP Error 404: Not Found"
+"lever/ashbyhq: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6813,12 +6791,12 @@
 "city": "London",
 "swe_flag": false,
 "errors": [
-"greenhouse/infotechresearchgroup: HTTP Error 404: Not Found",
-"ashby/infotechresearchgroup: HTTP Error 404: Not Found",
-"lever/infotechresearchgroup: HTTP Error 404: Not Found",
 "greenhouse/info-tech-research-group: HTTP Error 404: Not Found",
 "ashby/info-tech-research-group: HTTP Error 404: Not Found",
-"lever/info-tech-research-group: HTTP Error 404: Not Found"
+"lever/info-tech-research-group: HTTP Error 404: Not Found",
+"greenhouse/infotechresearchgroup: HTTP Error 404: Not Found",
+"ashby/infotechresearchgroup: HTTP Error 404: Not Found",
+"lever/infotechresearchgroup: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6846,12 +6824,12 @@
 "city": "Irvine",
 "swe_flag": true,
 "errors": [
-"greenhouse/blizzardentertainment: HTTP Error 404: Not Found",
-"ashby/blizzardentertainment: HTTP Error 404: Not Found",
-"lever/blizzardentertainment: HTTP Error 404: Not Found",
 "greenhouse/blizzard-entertainment: HTTP Error 404: Not Found",
 "ashby/blizzard-entertainment: HTTP Error 404: Not Found",
-"lever/blizzard-entertainment: HTTP Error 404: Not Found"
+"lever/blizzard-entertainment: HTTP Error 404: Not Found",
+"greenhouse/blizzardentertainment: HTTP Error 404: Not Found",
+"ashby/blizzardentertainment: HTTP Error 404: Not Found",
+"lever/blizzardentertainment: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6879,12 +6857,12 @@
 "city": "Pasadena",
 "swe_flag": false,
 "errors": [
-"greenhouse/bluebeam-software: HTTP Error 404: Not Found",
-"ashby/bluebeam-software: HTTP Error 404: Not Found",
-"lever/bluebeam-software: HTTP Error 404: Not Found",
 "greenhouse/bluebeam: HTTP Error 404: Not Found",
 "ashby/bluebeam: HTTP Error 404: Not Found",
-"lever/bluebeam: HTTP Error 404: Not Found"
+"lever/bluebeam: HTTP Error 404: Not Found",
+"greenhouse/bluebeam-software: HTTP Error 404: Not Found",
+"ashby/bluebeam-software: HTTP Error 404: Not Found",
+"lever/bluebeam-software: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -6960,11 +6938,6 @@
 "city": "London",
 "swe_flag": false,
 "errors": [
-"breezy/marketing: HTTP Error 404: Not Found",
-"breezy/fp: HTTP Error 400: Bad Request",
-"breezy/perform: HTTP Error 404: Not Found",
-"breezy/developer: HTTP Error 404: Not Found",
-"breezy/status: HTTP Error 404: Not Found",
 "greenhouse/forecast: HTTP Error 404: Not Found",
 "ashby/forecast: HTTP Error 404: Not Found",
 "lever/forecast: HTTP Error 404: Not Found",
@@ -7048,7 +7021,7 @@
 "ats": "greenhouse",
 "slug": "zscaler",
 "how": "guessed",
-"total": 311,
+"total": 312,
 "swe_us": 52
 },
 {
@@ -7074,12 +7047,13 @@
 "employees": 10445,
 "city": "San Francisco",
 "swe_flag": false,
-"status": "ok",
-"ats": "workday",
-"slug": "sunrun.wd5.myworkdayjobs.com/en-US/Sunrun_Careers",
-"how": "listed",
-"total": 2,
-"swe_us": 0
+"errors": [
+"workday/sunrun.wd5.myworkdayjobs.com/en-US/Sunrun_Careers: HTTP Error 429: Too Many Requests",
+"greenhouse/sunrun: HTTP Error 404: Not Found",
+"ashby/sunrun: HTTP Error 404: Not Found",
+"lever/sunrun: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "rec8ya15wgI5Vw18u",
@@ -7165,12 +7139,12 @@
 "city": "Manchester",
 "swe_flag": true,
 "errors": [
-"greenhouse/ncc-group: HTTP Error 404: Not Found",
-"ashby/ncc-group: HTTP Error 404: Not Found",
-"lever/ncc-group: HTTP Error 404: Not Found",
 "greenhouse/nccgroup: HTTP Error 404: Not Found",
 "ashby/nccgroup: HTTP Error 404: Not Found",
-"lever/nccgroup: HTTP Error 404: Not Found"
+"lever/nccgroup: HTTP Error 404: Not Found",
+"greenhouse/ncc-group: HTTP Error 404: Not Found",
+"ashby/ncc-group: HTTP Error 404: Not Found",
+"lever/ncc-group: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -7186,7 +7160,7 @@
 "ats": "greenhouse",
 "slug": "figure",
 "how": "listed",
-"total": 26,
+"total": 27,
 "swe_us": 2
 },
 {
@@ -7198,16 +7172,11 @@
 "city": "Surry Hills",
 "swe_flag": true,
 "errors": [
-"breezy/marketing: HTTP Error 404: Not Found",
-"breezy/fp: HTTP Error 400: Bad Request",
-"breezy/perform: HTTP Error 404: Not Found",
-"breezy/developer: HTTP Error 404: Not Found",
-"breezy/status: HTTP Error 404: Not Found",
-"greenhouse/breezy: HTTP Error 404: Not Found",
-"lever/breezy: HTTP Error 404: Not Found",
 "greenhouse/propeller: HTTP Error 404: Not Found",
 "ashby/propeller: HTTP Error 404: Not Found",
-"lever/propeller: HTTP Error 404: Not Found"
+"lever/propeller: HTTP Error 404: Not Found",
+"greenhouse/breezy: HTTP Error 404: Not Found",
+"lever/breezy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -7341,12 +7310,12 @@
 "city": "Mumbai",
 "swe_flag": false,
 "errors": [
-"greenhouse/hdfclife: HTTP Error 404: Not Found",
-"ashby/hdfclife: HTTP Error 404: Not Found",
-"lever/hdfclife: HTTP Error 404: Not Found",
 "greenhouse/hdfc-life: HTTP Error 404: Not Found",
 "ashby/hdfc-life: HTTP Error 404: Not Found",
-"lever/hdfc-life: HTTP Error 404: Not Found"
+"lever/hdfc-life: HTTP Error 404: Not Found",
+"greenhouse/hdfclife: HTTP Error 404: Not Found",
+"ashby/hdfclife: HTTP Error 404: Not Found",
+"lever/hdfclife: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -7656,16 +7625,11 @@
 "employees": 5994,
 "city": "Chicago",
 "swe_flag": true,
-"errors": [
-"greenhouse/uber-freight: HTTP Error 404: Not Found",
-"ashby/uber-freight: HTTP Error 404: Not Found",
-"lever/uber-freight: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "uberfreight",
 "how": "guessed",
-"total": 85,
+"total": 86,
 "swe_us": 7
 },
 {
@@ -7722,6 +7686,9 @@
 "city": "London",
 "swe_flag": true,
 "errors": [
+"greenhouse/leadforensics: HTTP Error 404: Not Found",
+"ashby/leadforensics: HTTP Error 404: Not Found",
+"lever/leadforensics: HTTP Error 404: Not Found",
 "greenhouse/lead-forensics: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -7844,13 +7811,12 @@
 "employees": 1868,
 "city": "Jacksonville",
 "swe_flag": true,
-"errors": [
-"workday/availity.wd1.myworkdayjobs.com/Availity_Careers_US: HTTP Error 429: Too Many Requests",
-"greenhouse/availity: HTTP Error 404: Not Found",
-"ashby/availity: HTTP Error 404: Not Found",
-"lever/availity: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "availity.wd1.myworkdayjobs.com/Availity_Careers_US",
+"how": "listed",
+"total": 3,
+"swe_us": 0
 },
 {
 "id": "recUfkVrkyW4VmS9T",
@@ -8094,12 +8060,16 @@
 "employees": 1521,
 "city": "Stuttgart",
 "swe_flag": true,
-"status": "ok",
-"ats": "workday",
-"slug": "hillenbrand.wd3.myworkdayjobs.com/en-US/Global",
-"how": "listed",
-"total": 0,
-"swe_us": 0
+"errors": [
+"workday/hillenbrand.wd3.myworkdayjobs.com/en-US/Global: HTTP Error 429: Too Many Requests",
+"greenhouse/coperion: HTTP Error 404: Not Found",
+"ashby/coperion: HTTP Error 404: Not Found",
+"lever/coperion: HTTP Error 404: Not Found",
+"greenhouse/hillenbrand: HTTP Error 404: Not Found",
+"ashby/hillenbrand: HTTP Error 404: Not Found",
+"lever/hillenbrand: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recDmhxir28ixTHhR",
@@ -8192,12 +8162,12 @@
 "greenhouse/absolutesecurity: HTTP Error 404: Not Found",
 "ashby/absolutesecurity: HTTP Error 404: Not Found",
 "lever/absolutesecurity: HTTP Error 404: Not Found",
-"greenhouse/absolute-cyberresilience: HTTP Error 404: Not Found",
-"ashby/absolute-cyberresilience: HTTP Error 404: Not Found",
-"lever/absolute-cyberresilience: HTTP Error 404: Not Found",
 "greenhouse/absolute-security: HTTP Error 404: Not Found",
 "ashby/absolute-security: HTTP Error 404: Not Found",
-"lever/absolute-security: HTTP Error 404: Not Found"
+"lever/absolute-security: HTTP Error 404: Not Found",
+"greenhouse/absolute-cyberresilience: HTTP Error 404: Not Found",
+"ashby/absolute-cyberresilience: HTTP Error 404: Not Found",
+"lever/absolute-cyberresilience: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -8209,11 +8179,6 @@
 "employees": 1702,
 "city": "Tel Aviv",
 "swe_flag": false,
-"errors": [
-"greenhouse/cato-networks: HTTP Error 404: Not Found",
-"ashby/cato-networks: HTTP Error 404: Not Found",
-"lever/cato-networks: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "catonetworks",
@@ -8278,8 +8243,8 @@
 "ats": "workable",
 "slug": "mindex",
 "how": "page",
-"total": 5,
-"swe_us": 3
+"total": 4,
+"swe_us": 2
 },
 {
 "id": "rect1aqBxnSxzEnRL",
@@ -8291,15 +8256,15 @@
 "swe_flag": true,
 "errors": [
 "workday/porch.wd1.myworkdayjobs.com/careers: HTTP Error 429: Too Many Requests",
-"greenhouse/porch-group: HTTP Error 404: Not Found",
-"ashby/porch-group: HTTP Error 404: Not Found",
-"lever/porch-group: HTTP Error 404: Not Found",
+"greenhouse/porchgroup: HTTP Error 404: Not Found",
+"ashby/porchgroup: HTTP Error 404: Not Found",
+"lever/porchgroup: HTTP Error 404: Not Found",
 "greenhouse/porch: HTTP Error 404: Not Found",
 "ashby/porch: HTTP Error 404: Not Found",
 "lever/porch: HTTP Error 404: Not Found",
-"greenhouse/porchgroup: HTTP Error 404: Not Found",
-"ashby/porchgroup: HTTP Error 404: Not Found",
-"lever/porchgroup: HTTP Error 404: Not Found"
+"greenhouse/porch-group: HTTP Error 404: Not Found",
+"ashby/porch-group: HTTP Error 404: Not Found",
+"lever/porch-group: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -8379,9 +8344,6 @@
 "city": "Lake Forest",
 "swe_flag": false,
 "errors": [
-"greenhouse/impactmybiz: HTTP Error 404: Not Found",
-"ashby/impactmybiz: HTTP Error 404: Not Found",
-"lever/impactmybiz: HTTP Error 404: Not Found",
 "greenhouse/impact-networking: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -8416,14 +8378,14 @@
 "swe_flag": true,
 "errors": [
 "lever/ChefRobotics: HTTP Error 404: Not Found",
+"greenhouse/chef-robotics: HTTP Error 404: Not Found",
+"ashby/chef-robotics: HTTP Error 404: Not Found",
+"lever/chef-robotics: HTTP Error 404: Not Found",
 "greenhouse/chefrobotics: HTTP Error 404: Not Found",
 "ashby/chefrobotics: HTTP Error 404: Not Found",
 "lever/chefrobotics: HTTP Error 404: Not Found",
 "greenhouse/lever: HTTP Error 404: Not Found",
-"ashby/lever: HTTP Error 404: Not Found",
-"greenhouse/chef-robotics: HTTP Error 404: Not Found",
-"ashby/chef-robotics: HTTP Error 404: Not Found",
-"lever/chef-robotics: HTTP Error 404: Not Found"
+"ashby/lever: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -8592,12 +8554,12 @@
 "city": "Chicago",
 "swe_flag": false,
 "errors": [
-"greenhouse/lasallenetwork: HTTP Error 404: Not Found",
-"ashby/lasallenetwork: HTTP Error 404: Not Found",
-"lever/lasallenetwork: HTTP Error 404: Not Found",
 "greenhouse/thelasallenetwork: HTTP Error 404: Not Found",
 "ashby/thelasallenetwork: HTTP Error 404: Not Found",
 "lever/thelasallenetwork: HTTP Error 404: Not Found",
+"greenhouse/lasallenetwork: HTTP Error 404: Not Found",
+"ashby/lasallenetwork: HTTP Error 404: Not Found",
+"lever/lasallenetwork: HTTP Error 404: Not Found",
 "greenhouse/lasalle-network: HTTP Error 404: Not Found",
 "ashby/lasalle-network: HTTP Error 404: Not Found",
 "lever/lasalle-network: HTTP Error 404: Not Found"
@@ -8713,12 +8675,12 @@
 "errors": [
 "recruitee/tagging-server: HTTP Error 400: Bad Request",
 "teamtailor/https://recruitee.com: HTTP Error 404: Not Found",
-"greenhouse/recruitee: HTTP Error 404: Not Found",
-"ashby/recruitee: HTTP Error 404: Not Found",
-"lever/recruitee: HTTP Error 404: Not Found",
 "greenhouse/settlemint: HTTP Error 404: Not Found",
 "ashby/settlemint: HTTP Error 404: Not Found",
-"lever/settlemint: HTTP Error 404: Not Found"
+"lever/settlemint: HTTP Error 404: Not Found",
+"greenhouse/recruitee: HTTP Error 404: Not Found",
+"ashby/recruitee: HTTP Error 404: Not Found",
+"lever/recruitee: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -8730,13 +8692,12 @@
 "employees": 921,
 "city": "New York",
 "swe_flag": true,
-"errors": [
-"workday/progyny.wd5.myworkdayjobs.com/progyny: HTTP Error 429: Too Many Requests",
-"greenhouse/progyny: HTTP Error 404: Not Found",
-"ashby/progyny: HTTP Error 404: Not Found",
-"lever/progyny: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "progyny.wd5.myworkdayjobs.com/progyny",
+"how": "listed",
+"total": 0,
+"swe_us": 0
 },
 {
 "id": "reczeWzFKVkZioUSI",
@@ -8808,12 +8769,12 @@
 "city": "Glen Allen",
 "swe_flag": true,
 "errors": [
-"greenhouse/apexsystems: HTTP Error 404: Not Found",
-"ashby/apexsystems: HTTP Error 404: Not Found",
-"lever/apexsystems: HTTP Error 404: Not Found",
 "greenhouse/apex-systems: HTTP Error 404: Not Found",
 "ashby/apex-systems: HTTP Error 404: Not Found",
-"lever/apex-systems: HTTP Error 404: Not Found"
+"lever/apex-systems: HTTP Error 404: Not Found",
+"greenhouse/apexsystems: HTTP Error 404: Not Found",
+"ashby/apexsystems: HTTP Error 404: Not Found",
+"lever/apexsystems: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -8858,6 +8819,11 @@
 "employees": 103,
 "city": "San Francisco",
 "swe_flag": true,
+"errors": [
+"greenhouse/glideapps: HTTP Error 404: Not Found",
+"ashby/glideapps: HTTP Error 404: Not Found",
+"lever/glideapps: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "glide",
@@ -8980,14 +8946,13 @@
 "city": "Christchurch",
 "swe_flag": false,
 "errors": [
-"workday/bentleysystems.wd5.myworkdayjobs.com/seequent: HTTP Error 429: Too Many Requests"
+"workday/bentleysystems.wd5.myworkdayjobs.com/seequent: HTTP Error 429: Too Many Requests",
+"workday/bentleysystems.wd5.myworkdayjobs.com/en-US/seequent: HTTP Error 429: Too Many Requests",
+"greenhouse/seequent: HTTP Error 404: Not Found",
+"ashby/seequent: HTTP Error 404: Not Found",
+"lever/seequent: HTTP Error 404: Not Found"
 ],
-"status": "ok",
-"ats": "workday",
-"slug": "bentleysystems.wd5.myworkdayjobs.com/en-US/seequent",
-"how": "page",
-"total": 24,
-"swe_us": 2
+"status": "unresolved"
 },
 {
 "id": "recRxbhkgilBdHQPT",
@@ -9030,12 +8995,12 @@
 "city": "Osaka",
 "swe_flag": false,
 "errors": [
-"greenhouse/keyence-corporation: HTTP Error 404: Not Found",
-"ashby/keyence-corporation: HTTP Error 404: Not Found",
-"lever/keyence-corporation: HTTP Error 404: Not Found",
 "greenhouse/keyence: HTTP Error 404: Not Found",
 "ashby/keyence: HTTP Error 404: Not Found",
 "lever/keyence: HTTP Error 404: Not Found",
+"greenhouse/keyence-corporation: HTTP Error 404: Not Found",
+"ashby/keyence-corporation: HTTP Error 404: Not Found",
+"lever/keyence-corporation: HTTP Error 404: Not Found",
 "greenhouse/keyencecorporation: HTTP Error 404: Not Found",
 "ashby/keyencecorporation: HTTP Error 404: Not Found",
 "lever/keyencecorporation: HTTP Error 404: Not Found"
@@ -9127,12 +9092,13 @@
 "employees": 5792,
 "city": "Liberty Lake",
 "swe_flag": false,
-"status": "ok",
-"ats": "workday",
-"slug": "itron.wd5.myworkdayjobs.com/Early_Careers",
-"how": "listed",
-"total": 2,
-"swe_us": 0
+"errors": [
+"workday/itron.wd5.myworkdayjobs.com/Early_Careers: HTTP Error 429: Too Many Requests",
+"greenhouse/itron: HTTP Error 404: Not Found",
+"ashby/itron: HTTP Error 404: Not Found",
+"lever/itron: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "rec4v9DO9zMbYjv5m",
@@ -9143,12 +9109,12 @@
 "city": "San Francisco",
 "swe_flag": false,
 "errors": [
-"greenhouse/yelp: HTTP Error 404: Not Found",
-"ashby/yelp: HTTP Error 404: Not Found",
-"lever/yelp: HTTP Error 404: Not Found",
 "greenhouse/yelp-com: HTTP Error 404: Not Found",
 "ashby/yelp-com: HTTP Error 404: Not Found",
-"lever/yelp-com: HTTP Error 404: Not Found"
+"lever/yelp-com: HTTP Error 404: Not Found",
+"greenhouse/yelp: HTTP Error 404: Not Found",
+"ashby/yelp: HTTP Error 404: Not Found",
+"lever/yelp: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -9161,11 +9127,6 @@
 "city": "San Francisco",
 "swe_flag": false,
 "errors": [
-"breezy/marketing: HTTP Error 404: Not Found",
-"breezy/fp: HTTP Error 400: Bad Request",
-"breezy/perform: HTTP Error 404: Not Found",
-"breezy/developer: HTTP Error 404: Not Found",
-"breezy/status: HTTP Error 404: Not Found",
 "greenhouse/golioth: HTTP Error 404: Not Found",
 "ashby/golioth: HTTP Error 404: Not Found",
 "lever/golioth: HTTP Error 404: Not Found",
@@ -9201,12 +9162,12 @@
 "city": "Chicago",
 "swe_flag": true,
 "errors": [
-"greenhouse/atlashxm: HTTP Error 404: Not Found",
-"ashby/atlashxm: HTTP Error 404: Not Found",
-"lever/atlashxm: HTTP Error 404: Not Found",
 "greenhouse/atlas-hxm: HTTP Error 404: Not Found",
 "ashby/atlas-hxm: HTTP Error 404: Not Found",
-"lever/atlas-hxm: HTTP Error 404: Not Found"
+"lever/atlas-hxm: HTTP Error 404: Not Found",
+"greenhouse/atlashxm: HTTP Error 404: Not Found",
+"ashby/atlashxm: HTTP Error 404: Not Found",
+"lever/atlashxm: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -9368,11 +9329,6 @@
 "employees": 170,
 "city": "Austin",
 "swe_flag": true,
-"errors": [
-"greenhouse/episode-six: HTTP Error 404: Not Found",
-"ashby/episode-six: HTTP Error 404: Not Found",
-"lever/episode-six: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "episodesix",
@@ -9404,12 +9360,12 @@
 "city": "Copenhagen",
 "swe_flag": false,
 "errors": [
-"greenhouse/a-p-moller-maersk: HTTP Error 404: Not Found",
-"ashby/a-p-moller-maersk: HTTP Error 404: Not Found",
-"lever/a-p-moller-maersk: HTTP Error 404: Not Found",
 "greenhouse/apmollermaersk: HTTP Error 404: Not Found",
 "ashby/apmollermaersk: HTTP Error 404: Not Found",
 "lever/apmollermaersk: HTTP Error 404: Not Found",
+"greenhouse/a-p-moller-maersk: HTTP Error 404: Not Found",
+"ashby/a-p-moller-maersk: HTTP Error 404: Not Found",
+"lever/a-p-moller-maersk: HTTP Error 404: Not Found",
 "greenhouse/maersk-group: HTTP Error 404: Not Found",
 "ashby/maersk-group: HTTP Error 404: Not Found",
 "lever/maersk-group: HTTP Error 404: Not Found"
@@ -9614,12 +9570,12 @@
 "city": "Boston",
 "swe_flag": false,
 "errors": [
-"greenhouse/vicinity-energy: HTTP Error 404: Not Found",
-"ashby/vicinity-energy: HTTP Error 404: Not Found",
-"lever/vicinity-energy: HTTP Error 404: Not Found",
 "greenhouse/vicinityenergy: HTTP Error 404: Not Found",
 "ashby/vicinityenergy: HTTP Error 404: Not Found",
-"lever/vicinityenergy: HTTP Error 404: Not Found"
+"lever/vicinityenergy: HTTP Error 404: Not Found",
+"greenhouse/vicinity-energy: HTTP Error 404: Not Found",
+"ashby/vicinity-energy: HTTP Error 404: Not Found",
+"lever/vicinity-energy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -9833,7 +9789,7 @@
 "ats": "greenhouse",
 "slug": "harbingermotors",
 "how": "listed",
-"total": 75,
+"total": 76,
 "swe_us": 5
 },
 {
@@ -9976,12 +9932,12 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
-"greenhouse/gametime: HTTP Error 404: Not Found",
-"ashby/gametime: HTTP Error 404: Not Found",
-"lever/gametime: HTTP Error 404: Not Found",
 "greenhouse/gametime-united: HTTP Error 404: Not Found",
 "ashby/gametime-united: HTTP Error 404: Not Found",
-"lever/gametime-united: HTTP Error 404: Not Found"
+"lever/gametime-united: HTTP Error 404: Not Found",
+"greenhouse/gametime: HTTP Error 404: Not Found",
+"ashby/gametime: HTTP Error 404: Not Found",
+"lever/gametime: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10278,12 +10234,12 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
-"greenhouse/voltagepark: HTTP Error 404: Not Found",
-"ashby/voltagepark: HTTP Error 404: Not Found",
-"lever/voltagepark: HTTP Error 404: Not Found",
 "greenhouse/voltage-park: HTTP Error 404: Not Found",
 "ashby/voltage-park: HTTP Error 404: Not Found",
-"lever/voltage-park: HTTP Error 404: Not Found"
+"lever/voltage-park: HTTP Error 404: Not Found",
+"greenhouse/voltagepark: HTTP Error 404: Not Found",
+"ashby/voltagepark: HTTP Error 404: Not Found",
+"lever/voltagepark: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10344,6 +10300,7 @@
 "employees": 632,
 "city": "Amsterdam",
 "swe_flag": true,
+"page_error": "HTTP Error 403: Forbidden",
 "errors": [
 "greenhouse/bynder: HTTP Error 404: Not Found"
 ],
@@ -10366,12 +10323,12 @@
 "greenhouse/brainsell: HTTP Error 404: Not Found",
 "ashby/brainsell: HTTP Error 404: Not Found",
 "lever/brainsell: HTTP Error 404: Not Found",
-"greenhouse/business-applications-division-of-atlantic: HTTP Error 404: Not Found",
-"ashby/business-applications-division-of-atlantic: HTTP Error 404: Not Found",
-"lever/business-applications-division-of-atlantic: HTTP Error 404: Not Found",
 "greenhouse/businessapplicationsdivisionofatlantic: HTTP Error 404: Not Found",
 "ashby/businessapplicationsdivisionofatlantic: HTTP Error 404: Not Found",
-"lever/businessapplicationsdivisionofatlantic: HTTP Error 404: Not Found"
+"lever/businessapplicationsdivisionofatlantic: HTTP Error 404: Not Found",
+"greenhouse/business-applications-division-of-atlantic: HTTP Error 404: Not Found",
+"ashby/business-applications-division-of-atlantic: HTTP Error 404: Not Found",
+"lever/business-applications-division-of-atlantic: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10432,12 +10389,12 @@
 "greenhouse/eci-software--solutions: HTTP Error 404: Not Found",
 "ashby/eci-software--solutions: HTTP Error 404: Not Found",
 "lever/eci-software--solutions: HTTP Error 404: Not Found",
-"greenhouse/ecisoftwaresolutions: HTTP Error 404: Not Found",
-"ashby/ecisoftwaresolutions: HTTP Error 404: Not Found",
-"lever/ecisoftwaresolutions: HTTP Error 404: Not Found",
 "greenhouse/eci-software-solutions: HTTP Error 404: Not Found",
 "ashby/eci-software-solutions: HTTP Error 404: Not Found",
-"lever/eci-software-solutions: HTTP Error 404: Not Found"
+"lever/eci-software-solutions: HTTP Error 404: Not Found",
+"greenhouse/ecisoftwaresolutions: HTTP Error 404: Not Found",
+"ashby/ecisoftwaresolutions: HTTP Error 404: Not Found",
+"lever/ecisoftwaresolutions: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10482,15 +10439,15 @@
 "swe_flag": false,
 "errors": [
 "workday/sees.wd1.myworkdayjobs.com/Sees_Candies: HTTP Error 429: Too Many Requests",
-"greenhouse/seescandyshops: HTTP Error 404: Not Found",
-"ashby/seescandyshops: HTTP Error 404: Not Found",
-"lever/seescandyshops: HTTP Error 404: Not Found",
+"greenhouse/sees: HTTP Error 404: Not Found",
+"ashby/sees: HTTP Error 404: Not Found",
+"lever/sees: HTTP Error 404: Not Found",
 "greenhouse/sees-candy-shops: HTTP Error 404: Not Found",
 "ashby/sees-candy-shops: HTTP Error 404: Not Found",
 "lever/sees-candy-shops: HTTP Error 404: Not Found",
-"greenhouse/sees: HTTP Error 429: Too Many Requests",
-"ashby/sees: HTTP Error 404: Not Found",
-"lever/sees: HTTP Error 404: Not Found"
+"greenhouse/seescandyshops: HTTP Error 404: Not Found",
+"ashby/seescandyshops: HTTP Error 404: Not Found",
+"lever/seescandyshops: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10581,15 +10538,15 @@
 "city": "Chicago",
 "swe_flag": true,
 "errors": [
-"greenhouse/donnelley-financial-solutions: HTTP Error 404: Not Found",
-"ashby/donnelley-financial-solutions: HTTP Error 404: Not Found",
-"lever/donnelley-financial-solutions: HTTP Error 404: Not Found",
 "greenhouse/donnelleyfinancialsolutions: HTTP Error 404: Not Found",
 "ashby/donnelleyfinancialsolutions: HTTP Error 404: Not Found",
 "lever/donnelleyfinancialsolutions: HTTP Error 404: Not Found",
 "greenhouse/dfinsolutions: HTTP Error 404: Not Found",
 "ashby/dfinsolutions: HTTP Error 404: Not Found",
-"lever/dfinsolutions: HTTP Error 404: Not Found"
+"lever/dfinsolutions: HTTP Error 404: Not Found",
+"greenhouse/donnelley-financial-solutions: HTTP Error 404: Not Found",
+"ashby/donnelley-financial-solutions: HTTP Error 404: Not Found",
+"lever/donnelley-financial-solutions: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10680,12 +10637,12 @@
 "city": "Detroit",
 "swe_flag": false,
 "errors": [
-"greenhouse/ascentcloud: HTTP Error 404: Not Found",
-"ashby/ascentcloud: HTTP Error 404: Not Found",
-"lever/ascentcloud: HTTP Error 404: Not Found",
 "greenhouse/ascent-cloud: HTTP Error 404: Not Found",
 "ashby/ascent-cloud: HTTP Error 404: Not Found",
-"lever/ascent-cloud: HTTP Error 404: Not Found"
+"lever/ascent-cloud: HTTP Error 404: Not Found",
+"greenhouse/ascentcloud: HTTP Error 404: Not Found",
+"ashby/ascentcloud: HTTP Error 404: Not Found",
+"lever/ascentcloud: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10766,12 +10723,12 @@
 "recruitee/status: HTTP Error 404: Not Found",
 "recruitee/feedback: HTTP Error 404: Not Found",
 "recruitee/2Fsupport: HTTP Error 404: Not Found",
-"greenhouse/tellent-recruitee: HTTP Error 404: Not Found",
-"ashby/tellent-recruitee: HTTP Error 404: Not Found",
-"lever/tellent-recruitee: HTTP Error 404: Not Found",
 "greenhouse/tellentrecruitee: HTTP Error 404: Not Found",
 "ashby/tellentrecruitee: HTTP Error 404: Not Found",
-"lever/tellentrecruitee: HTTP Error 404: Not Found"
+"lever/tellentrecruitee: HTTP Error 404: Not Found",
+"greenhouse/tellent-recruitee: HTTP Error 404: Not Found",
+"ashby/tellent-recruitee: HTTP Error 404: Not Found",
+"lever/tellent-recruitee: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10821,12 +10778,12 @@
 "greenhouse/new-breed: HTTP Error 404: Not Found",
 "ashby/new-breed: HTTP Error 404: Not Found",
 "lever/new-breed: HTTP Error 404: Not Found",
-"greenhouse/newbreedrevenue: HTTP Error 404: Not Found",
-"ashby/newbreedrevenue: HTTP Error 404: Not Found",
-"lever/newbreedrevenue: HTTP Error 404: Not Found",
 "greenhouse/newbreed: HTTP Error 404: Not Found",
 "ashby/newbreed: HTTP Error 404: Not Found",
-"lever/newbreed: HTTP Error 404: Not Found"
+"lever/newbreed: HTTP Error 404: Not Found",
+"greenhouse/newbreedrevenue: HTTP Error 404: Not Found",
+"ashby/newbreedrevenue: HTTP Error 404: Not Found",
+"lever/newbreedrevenue: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10950,12 +10907,12 @@
 "city": "Tempe",
 "swe_flag": false,
 "errors": [
-"greenhouse/imagine-learning: HTTP Error 404: Not Found",
-"ashby/imagine-learning: HTTP Error 404: Not Found",
-"lever/imagine-learning: HTTP Error 404: Not Found",
 "greenhouse/imaginelearning: HTTP Error 404: Not Found",
 "ashby/imaginelearning: HTTP Error 404: Not Found",
-"lever/imaginelearning: HTTP Error 404: Not Found"
+"lever/imaginelearning: HTTP Error 404: Not Found",
+"greenhouse/imagine-learning: HTTP Error 404: Not Found",
+"ashby/imagine-learning: HTTP Error 404: Not Found",
+"lever/imagine-learning: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -10969,12 +10926,12 @@
 "swe_flag": false,
 "errors": [
 "workday/osv-chegg.wd5.myworkdayjobs.com/Busuu: HTTP Error 429: Too Many Requests",
-"greenhouse/busuu: HTTP Error 429: Too Many Requests",
-"ashby/busuu: HTTP Error 404: Not Found",
-"lever/busuu: HTTP Error 404: Not Found",
 "greenhouse/osv-chegg: HTTP Error 404: Not Found",
 "ashby/osv-chegg: HTTP Error 404: Not Found",
-"lever/osv-chegg: HTTP Error 404: Not Found"
+"lever/osv-chegg: HTTP Error 404: Not Found",
+"greenhouse/busuu: HTTP Error 404: Not Found",
+"ashby/busuu: HTTP Error 404: Not Found",
+"lever/busuu: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11020,15 +10977,15 @@
 "city": "Ottawa",
 "swe_flag": false,
 "errors": [
+"greenhouse/fidussystems: HTTP Error 404: Not Found",
+"ashby/fidussystems: HTTP Error 404: Not Found",
+"lever/fidussystems: HTTP Error 404: Not Found",
 "greenhouse/fidus: HTTP Error 404: Not Found",
 "ashby/fidus: HTTP Error 404: Not Found",
 "lever/fidus: HTTP Error 404: Not Found",
 "greenhouse/fidus-systems: HTTP Error 404: Not Found",
 "ashby/fidus-systems: HTTP Error 404: Not Found",
-"lever/fidus-systems: HTTP Error 404: Not Found",
-"greenhouse/fidussystems: HTTP Error 404: Not Found",
-"ashby/fidussystems: HTTP Error 404: Not Found",
-"lever/fidussystems: HTTP Error 404: Not Found"
+"lever/fidus-systems: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11040,6 +10997,7 @@
 "employees": 89,
 "city": "Phoenix",
 "swe_flag": false,
+"page_error": "HTTP Error 403: Forbidden",
 "errors": [
 "greenhouse/trapp-technology: HTTP Error 404: Not Found",
 "ashby/trapp-technology: HTTP Error 404: Not Found",
@@ -11089,14 +11047,6 @@
 "employees": 220,
 "city": "Boston",
 "swe_flag": false,
-"errors": [
-"greenhouse/tomorrowio: HTTP Error 404: Not Found",
-"ashby/tomorrowio: HTTP Error 404: Not Found",
-"lever/tomorrowio: HTTP Error 404: Not Found",
-"greenhouse/tomorrow-io: HTTP Error 404: Not Found",
-"ashby/tomorrow-io: HTTP Error 404: Not Found",
-"lever/tomorrow-io: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "tomorrow",
@@ -11128,11 +11078,6 @@
 "city": "Blacksburg",
 "swe_flag": true,
 "page_error": "HTTP Error 403: Forbidden",
-"errors": [
-"greenhouse/torc: HTTP Error 404: Not Found",
-"ashby/torc: HTTP Error 404: Not Found",
-"lever/torc: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "torcrobotics",
@@ -11261,12 +11206,12 @@
 "city": "Indianapolis",
 "swe_flag": false,
 "errors": [
-"greenhouse/elevateventures: HTTP Error 404: Not Found",
-"ashby/elevateventures: HTTP Error 404: Not Found",
-"lever/elevateventures: HTTP Error 404: Not Found",
 "greenhouse/elevate-ventures: HTTP Error 404: Not Found",
 "ashby/elevate-ventures: HTTP Error 404: Not Found",
-"lever/elevate-ventures: HTTP Error 404: Not Found"
+"lever/elevate-ventures: HTTP Error 404: Not Found",
+"greenhouse/elevateventures: HTTP Error 404: Not Found",
+"ashby/elevateventures: HTTP Error 404: Not Found",
+"lever/elevateventures: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11294,12 +11239,12 @@
 "city": "San Diego",
 "swe_flag": false,
 "errors": [
-"greenhouse/sayvasolutions: HTTP Error 404: Not Found",
-"ashby/sayvasolutions: HTTP Error 404: Not Found",
-"lever/sayvasolutions: HTTP Error 404: Not Found",
 "greenhouse/sayva-solutions: HTTP Error 404: Not Found",
 "ashby/sayva-solutions: HTTP Error 404: Not Found",
-"lever/sayva-solutions: HTTP Error 404: Not Found"
+"lever/sayva-solutions: HTTP Error 404: Not Found",
+"greenhouse/sayvasolutions: HTTP Error 404: Not Found",
+"ashby/sayvasolutions: HTTP Error 404: Not Found",
+"lever/sayvasolutions: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11330,12 +11275,12 @@
 "greenhouse/hawkridgesys: HTTP Error 404: Not Found",
 "ashby/hawkridgesys: HTTP Error 404: Not Found",
 "lever/hawkridgesys: HTTP Error 404: Not Found",
+"greenhouse/hawkridgesystems: HTTP Error 404: Not Found",
+"ashby/hawkridgesystems: HTTP Error 404: Not Found",
+"lever/hawkridgesystems: HTTP Error 404: Not Found",
 "greenhouse/hawk-ridge-systems: HTTP Error 404: Not Found",
 "ashby/hawk-ridge-systems: HTTP Error 404: Not Found",
-"lever/hawk-ridge-systems: HTTP Error 404: Not Found",
-"greenhouse/hawkridgesystems: HTTP Error 429: Too Many Requests",
-"ashby/hawkridgesystems: HTTP Error 404: Not Found",
-"lever/hawkridgesystems: HTTP Error 404: Not Found"
+"lever/hawk-ridge-systems: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11363,6 +11308,9 @@
 "city": "Remote",
 "swe_flag": false,
 "errors": [
+"greenhouse/circle-internet-financial: HTTP Error 404: Not Found",
+"ashby/circle-internet-financial: HTTP Error 404: Not Found",
+"lever/circle-internet-financial: HTTP Error 404: Not Found",
 "greenhouse/circle: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -11410,11 +11358,6 @@
 "employees": 98,
 "city": "Albany",
 "swe_flag": true,
-"errors": [
-"greenhouse/bestpass-by-fleetworthy: HTTP Error 404: Not Found",
-"ashby/bestpass-by-fleetworthy: HTTP Error 404: Not Found",
-"lever/bestpass-by-fleetworthy: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "bestpass",
@@ -11667,12 +11610,12 @@
 "errors": [
 "teamtailor/https://app.teamtailor.com: mismatched tag: line 32, column 4",
 "teamtailor/https://www.teamtailor.com: HTTP Error 404: Not Found",
-"greenhouse/trader-interactive: HTTP Error 404: Not Found",
-"ashby/trader-interactive: HTTP Error 404: Not Found",
-"lever/trader-interactive: HTTP Error 404: Not Found",
 "greenhouse/traderinteractive: HTTP Error 404: Not Found",
 "ashby/traderinteractive: HTTP Error 404: Not Found",
-"lever/traderinteractive: HTTP Error 404: Not Found"
+"lever/traderinteractive: HTTP Error 404: Not Found",
+"greenhouse/trader-interactive: HTTP Error 404: Not Found",
+"ashby/trader-interactive: HTTP Error 404: Not Found",
+"lever/trader-interactive: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11775,6 +11718,7 @@
 "employees": 338,
 "city": "Berlin",
 "swe_flag": true,
+"page_error": "<urlopen error timed out>",
 "errors": [
 "greenhouse/careerfoundry: HTTP Error 404: Not Found",
 "ashby/careerfoundry: HTTP Error 404: Not Found",
@@ -11792,15 +11736,15 @@
 "swe_flag": true,
 "errors": [
 "rippling/linus-health: HTTP Error 403: Forbidden",
-"greenhouse/linus-health: HTTP Error 404: Not Found",
-"ashby/linus-health: HTTP Error 404: Not Found",
-"lever/linus-health: HTTP Error 404: Not Found",
 "greenhouse/ats: HTTP Error 404: Not Found",
 "ashby/ats: HTTP Error 404: Not Found",
 "lever/ats: HTTP Error 404: Not Found",
 "greenhouse/linushealth: HTTP Error 404: Not Found",
 "ashby/linushealth: HTTP Error 404: Not Found",
-"lever/linushealth: HTTP Error 404: Not Found"
+"lever/linushealth: HTTP Error 404: Not Found",
+"greenhouse/linus-health: HTTP Error 404: Not Found",
+"ashby/linus-health: HTTP Error 404: Not Found",
+"lever/linus-health: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11813,15 +11757,15 @@
 "city": "London",
 "swe_flag": false,
 "errors": [
-"greenhouse/lmax: HTTP Error 404: Not Found",
-"ashby/lmax: HTTP Error 404: Not Found",
-"lever/lmax: HTTP Error 404: Not Found",
+"greenhouse/lmaxgroup: HTTP Error 404: Not Found",
+"ashby/lmaxgroup: HTTP Error 404: Not Found",
+"lever/lmaxgroup: HTTP Error 404: Not Found",
 "greenhouse/lmax-group: HTTP Error 404: Not Found",
 "ashby/lmax-group: HTTP Error 404: Not Found",
 "lever/lmax-group: HTTP Error 404: Not Found",
-"greenhouse/lmaxgroup: HTTP Error 404: Not Found",
-"ashby/lmaxgroup: HTTP Error 404: Not Found",
-"lever/lmaxgroup: HTTP Error 404: Not Found"
+"greenhouse/lmax: HTTP Error 404: Not Found",
+"ashby/lmax: HTTP Error 404: Not Found",
+"lever/lmax: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11850,15 +11794,15 @@
 "swe_flag": true,
 "errors": [
 "workday/aes.wd1.myworkdayjobs.com/en-US/AES_US: HTTP Error 429: Too Many Requests",
+"greenhouse/aes: HTTP Error 404: Not Found",
+"ashby/aes: HTTP Error 404: Not Found",
+"lever/aes: HTTP Error 404: Not Found",
 "greenhouse/theaescorporation: HTTP Error 404: Not Found",
 "ashby/theaescorporation: HTTP Error 404: Not Found",
 "lever/theaescorporation: HTTP Error 404: Not Found",
 "greenhouse/the-aes-corporation: HTTP Error 404: Not Found",
 "ashby/the-aes-corporation: HTTP Error 404: Not Found",
-"lever/the-aes-corporation: HTTP Error 404: Not Found",
-"greenhouse/aes: HTTP Error 404: Not Found",
-"ashby/aes: HTTP Error 404: Not Found",
-"lever/aes: HTTP Error 404: Not Found"
+"lever/the-aes-corporation: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11887,11 +11831,11 @@
 "swe_flag": true,
 "errors": [
 "teamtailor/https://www.lenusehealth.com: HTTP Error 404: Not Found",
-"ashby/lenusehealth: HTTP Error 404: Not Found",
-"lever/lenusehealth: HTTP Error 404: Not Found",
-"greenhouse/lenus: HTTP Error 429: Too Many Requests",
+"greenhouse/lenus: HTTP Error 404: Not Found",
 "ashby/lenus: HTTP Error 404: Not Found",
-"lever/lenus: HTTP Error 404: Not Found"
+"lever/lenus: HTTP Error 404: Not Found",
+"ashby/lenusehealth: HTTP Error 404: Not Found",
+"lever/lenusehealth: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11925,12 +11869,12 @@
 "city": "Denver",
 "swe_flag": false,
 "errors": [
-"greenhouse/vationventures: HTTP Error 404: Not Found",
-"ashby/vationventures: HTTP Error 404: Not Found",
-"lever/vationventures: HTTP Error 404: Not Found",
 "greenhouse/vation-ventures: HTTP Error 404: Not Found",
 "ashby/vation-ventures: HTTP Error 404: Not Found",
-"lever/vation-ventures: HTTP Error 404: Not Found"
+"lever/vation-ventures: HTTP Error 404: Not Found",
+"greenhouse/vationventures: HTTP Error 404: Not Found",
+"ashby/vationventures: HTTP Error 404: Not Found",
+"lever/vationventures: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -11980,8 +11924,8 @@
 "ats": "workday",
 "slug": "empower.wd12.myworkdayjobs.com/empower",
 "how": "listed",
-"total": 9,
-"swe_us": 0
+"total": 10,
+"swe_us": 1
 },
 {
 "id": "recpe5g9wDkSOudE7",
@@ -12023,12 +11967,12 @@
 "swe_flag": false,
 "errors": [
 "rippling/consensus: HTTP Error 403: Forbidden",
+"greenhouse/consensus: HTTP Error 404: Not Found",
+"ashby/consensus: HTTP Error 404: Not Found",
+"lever/consensus: HTTP Error 404: Not Found",
 "greenhouse/goconsensus: HTTP Error 404: Not Found",
 "ashby/goconsensus: HTTP Error 404: Not Found",
-"lever/goconsensus: HTTP Error 404: Not Found",
-"greenhouse/consensus: HTTP Error 429: Too Many Requests",
-"ashby/consensus: HTTP Error 404: Not Found",
-"lever/consensus: HTTP Error 404: Not Found"
+"lever/goconsensus: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -12057,12 +12001,12 @@
 "swe_flag": false,
 "errors": [
 "workday/lego.wd103.myworkdayjobs.com/LEGO_External: HTTP Error 429: Too Many Requests",
-"greenhouse/thelegogroup: HTTP Error 404: Not Found",
-"ashby/thelegogroup: HTTP Error 404: Not Found",
-"lever/thelegogroup: HTTP Error 404: Not Found",
 "greenhouse/the-lego-group: HTTP Error 404: Not Found",
 "ashby/the-lego-group: HTTP Error 404: Not Found",
 "lever/the-lego-group: HTTP Error 404: Not Found",
+"greenhouse/thelegogroup: HTTP Error 404: Not Found",
+"ashby/thelegogroup: HTTP Error 404: Not Found",
+"lever/thelegogroup: HTTP Error 404: Not Found",
 "greenhouse/lego: HTTP Error 404: Not Found",
 "ashby/lego: HTTP Error 404: Not Found",
 "lever/lego: HTTP Error 404: Not Found"
@@ -12078,7 +12022,7 @@
 "city": "Boston",
 "swe_flag": false,
 "errors": [
-"greenhouse/lusha: HTTP Error 429: Too Many Requests",
+"greenhouse/lusha: HTTP Error 404: Not Found",
 "ashby/lusha: HTTP Error 404: Not Found",
 "lever/lusha: HTTP Error 404: Not Found"
 ],
@@ -12093,12 +12037,12 @@
 "city": "Philadelphia",
 "swe_flag": true,
 "errors": [
+"greenhouse/audacy-inc: HTTP Error 404: Not Found",
+"ashby/audacy-inc: HTTP Error 404: Not Found",
+"lever/audacy-inc: HTTP Error 404: Not Found",
 "greenhouse/audacy: HTTP Error 404: Not Found",
 "ashby/audacy: HTTP Error 404: Not Found",
-"lever/audacy: HTTP Error 404: Not Found",
-"greenhouse/audacy-inc: HTTP Error 429: Too Many Requests",
-"ashby/audacy-inc: HTTP Error 404: Not Found",
-"lever/audacy-inc: HTTP Error 404: Not Found"
+"lever/audacy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -12111,7 +12055,7 @@
 "city": "Vancouver",
 "swe_flag": true,
 "errors": [
-"greenhouse/picovoice: HTTP Error 429: Too Many Requests",
+"greenhouse/picovoice: HTTP Error 404: Not Found",
 "ashby/picovoice: HTTP Error 404: Not Found",
 "lever/picovoice: HTTP Error 404: Not Found"
 ],
@@ -12126,7 +12070,7 @@
 "city": "New York",
 "swe_flag": false,
 "errors": [
-"greenhouse/getbalance: HTTP Error 429: Too Many Requests",
+"greenhouse/getbalance: HTTP Error 404: Not Found",
 "ashby/getbalance: HTTP Error 404: Not Found",
 "lever/getbalance: HTTP Error 404: Not Found",
 "greenhouse/balance: HTTP Error 404: Not Found",
@@ -12159,7 +12103,7 @@
 "city": "Bethesda",
 "swe_flag": false,
 "errors": [
-"greenhouse/stayntouch: HTTP Error 429: Too Many Requests",
+"greenhouse/stayntouch: HTTP Error 404: Not Found",
 "ashby/stayntouch: HTTP Error 404: Not Found",
 "lever/stayntouch: HTTP Error 404: Not Found"
 ],
@@ -12174,7 +12118,7 @@
 "city": "Troy",
 "swe_flag": false,
 "errors": [
-"greenhouse/365-retail-markets: HTTP Error 429: Too Many Requests",
+"greenhouse/365-retail-markets: HTTP Error 404: Not Found",
 "ashby/365-retail-markets: HTTP Error 404: Not Found",
 "lever/365-retail-markets: HTTP Error 404: Not Found",
 "greenhouse/365retailmarkets: HTTP Error 404: Not Found",
@@ -12206,12 +12150,13 @@
 "employees": 5177,
 "city": "Batesville",
 "swe_flag": true,
-"status": "ok",
-"ats": "workday",
-"slug": "hillenbrand.wd3.myworkdayjobs.com/Global",
-"how": "listed",
-"total": 0,
-"swe_us": 0
+"errors": [
+"workday/hillenbrand.wd3.myworkdayjobs.com/Global: HTTP Error 429: Too Many Requests",
+"greenhouse/hillenbrand: HTTP Error 404: Not Found",
+"ashby/hillenbrand: HTTP Error 404: Not Found",
+"lever/hillenbrand: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recuHytAfZZudis64",
@@ -12239,7 +12184,7 @@
 "errors": [
 "teamtailor/https://app.teamtailor.com: mismatched tag: line 32, column 4",
 "teamtailor/https://www.teamtailor.com: HTTP Error 404: Not Found",
-"greenhouse/boozt: HTTP Error 429: Too Many Requests",
+"greenhouse/boozt: HTTP Error 404: Not Found",
 "ashby/boozt: HTTP Error 404: Not Found",
 "lever/boozt: HTTP Error 404: Not Found",
 "greenhouse/booztgroup: HTTP Error 404: Not Found",
@@ -12257,9 +12202,6 @@
 "city": "Santa Monica",
 "swe_flag": true,
 "errors": [
-"greenhouse/uppartners: HTTP Error 429: Too Many Requests",
-"ashby/uppartners: HTTP Error 404: Not Found",
-"lever/uppartners: HTTP Error 404: Not Found",
 "greenhouse/up: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -12278,7 +12220,7 @@
 "city": "Fairfax",
 "swe_flag": true,
 "errors": [
-"greenhouse/govcio: HTTP Error 429: Too Many Requests",
+"greenhouse/govcio: HTTP Error 404: Not Found",
 "ashby/govcio: HTTP Error 404: Not Found",
 "lever/govcio: HTTP Error 404: Not Found"
 ],
@@ -12308,7 +12250,7 @@
 "city": "Richland",
 "swe_flag": true,
 "errors": [
-"greenhouse/pacificnorthwestnationallaboratory: HTTP Error 429: Too Many Requests",
+"greenhouse/pacificnorthwestnationallaboratory: HTTP Error 404: Not Found",
 "ashby/pacificnorthwestnationallaboratory: HTTP Error 404: Not Found",
 "lever/pacificnorthwestnationallaboratory: HTTP Error 404: Not Found",
 "greenhouse/pacific-northwest-national-laboratory: HTTP Error 404: Not Found",
@@ -12414,6 +12356,7 @@
 "employees": 172,
 "city": "Miami",
 "swe_flag": false,
+"page_error": "<urlopen error timed out>",
 "errors": [
 "greenhouse/avicado: HTTP Error 404: Not Found",
 "ashby/avicado: HTTP Error 404: Not Found",
@@ -12493,15 +12436,10 @@
 "city": "Waltham",
 "swe_flag": false,
 "errors": [
-"breezy/marketing: HTTP Error 404: Not Found",
-"breezy/fp: HTTP Error 400: Bad Request",
-"breezy/perform: HTTP Error 404: Not Found",
-"breezy/developer: HTTP Error 404: Not Found",
-"breezy/status: HTTP Error 404: Not Found",
-"greenhouse/breezy: HTTP Error 404: Not Found",
-"lever/breezy: HTTP Error 404: Not Found",
 "greenhouse/connectrn: HTTP Error 404: Not Found",
-"lever/connectrn: HTTP Error 404: Not Found"
+"lever/connectrn: HTTP Error 404: Not Found",
+"greenhouse/breezy: HTTP Error 404: Not Found",
+"lever/breezy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -12585,15 +12523,15 @@
 "city": "Tysons",
 "swe_flag": true,
 "errors": [
-"greenhouse/m-c-dean-inc: HTTP Error 404: Not Found",
-"ashby/m-c-dean-inc: HTTP Error 404: Not Found",
-"lever/m-c-dean-inc: HTTP Error 404: Not Found",
+"greenhouse/m-c-dean: HTTP Error 404: Not Found",
+"ashby/m-c-dean: HTTP Error 404: Not Found",
+"lever/m-c-dean: HTTP Error 404: Not Found",
 "greenhouse/mcdean: HTTP Error 404: Not Found",
 "ashby/mcdean: HTTP Error 404: Not Found",
 "lever/mcdean: HTTP Error 404: Not Found",
-"greenhouse/m-c-dean: HTTP Error 404: Not Found",
-"ashby/m-c-dean: HTTP Error 404: Not Found",
-"lever/m-c-dean: HTTP Error 404: Not Found"
+"greenhouse/m-c-dean-inc: HTTP Error 404: Not Found",
+"ashby/m-c-dean-inc: HTTP Error 404: Not Found",
+"lever/m-c-dean-inc: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -12717,12 +12655,12 @@
 "greenhouse/learn-amp-b-corp: HTTP Error 404: Not Found",
 "ashby/learn-amp-b-corp: HTTP Error 404: Not Found",
 "lever/learn-amp-b-corp: HTTP Error 404: Not Found",
-"greenhouse/learnamp: HTTP Error 404: Not Found",
-"ashby/learnamp: HTTP Error 404: Not Found",
-"lever/learnamp: HTTP Error 404: Not Found",
 "greenhouse/learnampbcorp: HTTP Error 404: Not Found",
 "ashby/learnampbcorp: HTTP Error 404: Not Found",
-"lever/learnampbcorp: HTTP Error 404: Not Found"
+"lever/learnampbcorp: HTTP Error 404: Not Found",
+"greenhouse/learnamp: HTTP Error 404: Not Found",
+"ashby/learnamp: HTTP Error 404: Not Found",
+"lever/learnamp: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -12845,6 +12783,11 @@
 "employees": 2307,
 "city": "Palo Alto",
 "swe_flag": true,
+"errors": [
+"greenhouse/khan-academy: HTTP Error 404: Not Found",
+"ashby/khan-academy: HTTP Error 404: Not Found",
+"lever/khan-academy: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "khanacademy",
@@ -12940,12 +12883,12 @@
 "greenhouse/urbanjungleinsurance: HTTP Error 404: Not Found",
 "ashby/urbanjungleinsurance: HTTP Error 404: Not Found",
 "lever/urbanjungleinsurance: HTTP Error 404: Not Found",
-"greenhouse/myurbanjungle: HTTP Error 404: Not Found",
-"ashby/myurbanjungle: HTTP Error 404: Not Found",
-"lever/myurbanjungle: HTTP Error 404: Not Found",
 "greenhouse/urban-jungle-insurance: HTTP Error 404: Not Found",
 "ashby/urban-jungle-insurance: HTTP Error 404: Not Found",
-"lever/urban-jungle-insurance: HTTP Error 404: Not Found"
+"lever/urban-jungle-insurance: HTTP Error 404: Not Found",
+"greenhouse/myurbanjungle: HTTP Error 404: Not Found",
+"ashby/myurbanjungle: HTTP Error 404: Not Found",
+"lever/myurbanjungle: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -12958,12 +12901,12 @@
 "city": "Chicago",
 "swe_flag": false,
 "errors": [
-"greenhouse/echogloballogistics: HTTP Error 404: Not Found",
-"ashby/echogloballogistics: HTTP Error 404: Not Found",
-"lever/echogloballogistics: HTTP Error 404: Not Found",
 "greenhouse/echo-global-logistics: HTTP Error 404: Not Found",
 "ashby/echo-global-logistics: HTTP Error 404: Not Found",
-"lever/echo-global-logistics: HTTP Error 404: Not Found"
+"lever/echo-global-logistics: HTTP Error 404: Not Found",
+"greenhouse/echogloballogistics: HTTP Error 404: Not Found",
+"ashby/echogloballogistics: HTTP Error 404: Not Found",
+"lever/echogloballogistics: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13050,13 +12993,12 @@
 "employees": 2937,
 "city": "Tukwila",
 "swe_flag": true,
-"errors": [
-"workday/becu.wd1.myworkdayjobs.com/External: HTTP Error 429: Too Many Requests",
-"greenhouse/becu: HTTP Error 404: Not Found",
-"ashby/becu: HTTP Error 404: Not Found",
-"lever/becu: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "becu.wd1.myworkdayjobs.com/External",
+"how": "listed",
+"total": 2,
+"swe_us": 0
 },
 {
 "id": "recSus117NI8hHo17",
@@ -13112,9 +13054,6 @@
 "city": "Tel Aviv",
 "swe_flag": false,
 "errors": [
-"greenhouse/titandxp: HTTP Error 404: Not Found",
-"ashby/titandxp: HTTP Error 404: Not Found",
-"lever/titandxp: HTTP Error 404: Not Found",
 "greenhouse/titan: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -13193,15 +13132,15 @@
 "city": "Waltham",
 "swe_flag": false,
 "errors": [
-"greenhouse/marketone-international: HTTP Error 404: Not Found",
-"ashby/marketone-international: HTTP Error 404: Not Found",
-"lever/marketone-international: HTTP Error 404: Not Found",
+"greenhouse/marketoneinternational: HTTP Error 404: Not Found",
+"ashby/marketoneinternational: HTTP Error 404: Not Found",
+"lever/marketoneinternational: HTTP Error 404: Not Found",
 "greenhouse/marketone: HTTP Error 404: Not Found",
 "ashby/marketone: HTTP Error 404: Not Found",
 "lever/marketone: HTTP Error 404: Not Found",
-"greenhouse/marketoneinternational: HTTP Error 404: Not Found",
-"ashby/marketoneinternational: HTTP Error 404: Not Found",
-"lever/marketoneinternational: HTTP Error 404: Not Found"
+"greenhouse/marketone-international: HTTP Error 404: Not Found",
+"ashby/marketone-international: HTTP Error 404: Not Found",
+"lever/marketone-international: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13244,15 +13183,15 @@
 "city": "Toronto",
 "swe_flag": false,
 "errors": [
-"greenhouse/mosaicmfg: HTTP Error 404: Not Found",
-"ashby/mosaicmfg: HTTP Error 404: Not Found",
-"lever/mosaicmfg: HTTP Error 404: Not Found",
 "greenhouse/mosaicmanufacturing: HTTP Error 404: Not Found",
 "ashby/mosaicmanufacturing: HTTP Error 404: Not Found",
 "lever/mosaicmanufacturing: HTTP Error 404: Not Found",
 "greenhouse/mosaic-manufacturing: HTTP Error 404: Not Found",
 "ashby/mosaic-manufacturing: HTTP Error 404: Not Found",
-"lever/mosaic-manufacturing: HTTP Error 404: Not Found"
+"lever/mosaic-manufacturing: HTTP Error 404: Not Found",
+"greenhouse/mosaicmfg: HTTP Error 404: Not Found",
+"ashby/mosaicmfg: HTTP Error 404: Not Found",
+"lever/mosaicmfg: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13425,12 +13364,12 @@
 "city": "Austin",
 "swe_flag": false,
 "errors": [
-"greenhouse/watermark: HTTP Error 404: Not Found",
-"ashby/watermark: HTTP Error 404: Not Found",
-"lever/watermark: HTTP Error 404: Not Found",
 "greenhouse/watermarkinsights: HTTP Error 404: Not Found",
 "ashby/watermarkinsights: HTTP Error 404: Not Found",
-"lever/watermarkinsights: HTTP Error 404: Not Found"
+"lever/watermarkinsights: HTTP Error 404: Not Found",
+"greenhouse/watermark: HTTP Error 404: Not Found",
+"ashby/watermark: HTTP Error 404: Not Found",
+"lever/watermark: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13445,7 +13384,7 @@
 "status": "ok",
 "ats": "greenhouse",
 "slug": "plative",
-"how": "guessed",
+"how": "page",
 "total": 20,
 "swe_us": 1
 },
@@ -13611,15 +13550,15 @@
 "city": "Cambridge",
 "swe_flag": true,
 "errors": [
+"greenhouse/kensho-technologies: HTTP Error 404: Not Found",
+"ashby/kensho-technologies: HTTP Error 404: Not Found",
+"lever/kensho-technologies: HTTP Error 404: Not Found",
 "greenhouse/kensho: HTTP Error 404: Not Found",
 "ashby/kensho: HTTP Error 404: Not Found",
 "lever/kensho: HTTP Error 404: Not Found",
 "greenhouse/kenshotechnologies: HTTP Error 404: Not Found",
 "ashby/kenshotechnologies: HTTP Error 404: Not Found",
-"lever/kenshotechnologies: HTTP Error 404: Not Found",
-"greenhouse/kensho-technologies: HTTP Error 404: Not Found",
-"ashby/kensho-technologies: HTTP Error 404: Not Found",
-"lever/kensho-technologies: HTTP Error 404: Not Found"
+"lever/kenshotechnologies: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13636,12 +13575,12 @@
 "greenhouse/nordcloud-an-ibm-company: HTTP Error 404: Not Found",
 "ashby/nordcloud-an-ibm-company: HTTP Error 404: Not Found",
 "lever/nordcloud-an-ibm-company: HTTP Error 404: Not Found",
-"greenhouse/nordcloudanibmcompany: HTTP Error 404: Not Found",
-"ashby/nordcloudanibmcompany: HTTP Error 404: Not Found",
-"lever/nordcloudanibmcompany: HTTP Error 404: Not Found",
 "greenhouse/nordcloud-career: HTTP Error 404: Not Found",
 "ashby/nordcloud-career: HTTP Error 404: Not Found",
-"lever/nordcloud-career: HTTP Error 404: Not Found"
+"lever/nordcloud-career: HTTP Error 404: Not Found",
+"greenhouse/nordcloudanibmcompany: HTTP Error 404: Not Found",
+"ashby/nordcloudanibmcompany: HTTP Error 404: Not Found",
+"lever/nordcloudanibmcompany: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13747,15 +13686,15 @@
 "city": "Los Angeles",
 "swe_flag": false,
 "errors": [
-"greenhouse/allied-global-mkg: HTTP Error 404: Not Found",
-"ashby/allied-global-mkg: HTTP Error 404: Not Found",
-"lever/allied-global-mkg: HTTP Error 404: Not Found",
+"greenhouse/alliedglobalmarketing: HTTP Error 404: Not Found",
+"ashby/alliedglobalmarketing: HTTP Error 404: Not Found",
+"lever/alliedglobalmarketing: HTTP Error 404: Not Found",
 "greenhouse/allied-global-marketing: HTTP Error 404: Not Found",
 "ashby/allied-global-marketing: HTTP Error 404: Not Found",
 "lever/allied-global-marketing: HTTP Error 404: Not Found",
-"greenhouse/alliedglobalmarketing: HTTP Error 404: Not Found",
-"ashby/alliedglobalmarketing: HTTP Error 404: Not Found",
-"lever/alliedglobalmarketing: HTTP Error 404: Not Found"
+"greenhouse/allied-global-mkg: HTTP Error 404: Not Found",
+"ashby/allied-global-mkg: HTTP Error 404: Not Found",
+"lever/allied-global-mkg: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -13896,15 +13835,15 @@
 "city": "Amsterdam",
 "swe_flag": false,
 "errors": [
-"greenhouse/booking-com: HTTP Error 404: Not Found",
-"ashby/booking-com: HTTP Error 404: Not Found",
-"lever/booking-com: HTTP Error 404: Not Found",
 "greenhouse/booking: HTTP Error 404: Not Found",
 "ashby/booking: HTTP Error 404: Not Found",
 "lever/booking: HTTP Error 404: Not Found",
 "greenhouse/bookingcom: HTTP Error 404: Not Found",
 "ashby/bookingcom: HTTP Error 404: Not Found",
-"lever/bookingcom: HTTP Error 404: Not Found"
+"lever/bookingcom: HTTP Error 404: Not Found",
+"greenhouse/booking-com: HTTP Error 404: Not Found",
+"ashby/booking-com: HTTP Error 404: Not Found",
+"lever/booking-com: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14024,12 +13963,12 @@
 "swe_flag": false,
 "errors": [
 "rippling/solv-health: HTTP Error 403: Forbidden",
-"greenhouse/solv: HTTP Error 404: Not Found",
-"ashby/solv: HTTP Error 404: Not Found",
-"lever/solv: HTTP Error 404: Not Found",
 "greenhouse/solvhealth: HTTP Error 404: Not Found",
 "ashby/solvhealth: HTTP Error 404: Not Found",
-"lever/solvhealth: HTTP Error 404: Not Found"
+"lever/solvhealth: HTTP Error 404: Not Found",
+"greenhouse/solv: HTTP Error 404: Not Found",
+"ashby/solv: HTTP Error 404: Not Found",
+"lever/solv: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14090,15 +14029,15 @@
 "city": "Scottsdale",
 "swe_flag": false,
 "errors": [
-"greenhouse/thefrenchagencyprofessionalplacement: HTTP Error 404: Not Found",
-"ashby/thefrenchagencyprofessionalplacement: HTTP Error 404: Not Found",
-"lever/thefrenchagencyprofessionalplacement: HTTP Error 404: Not Found",
+"greenhouse/frenchagency: HTTP Error 404: Not Found",
+"ashby/frenchagency: HTTP Error 404: Not Found",
+"lever/frenchagency: HTTP Error 404: Not Found",
 "greenhouse/the-french-agency-professional-placement: HTTP Error 404: Not Found",
 "ashby/the-french-agency-professional-placement: HTTP Error 404: Not Found",
 "lever/the-french-agency-professional-placement: HTTP Error 404: Not Found",
-"greenhouse/frenchagency: HTTP Error 404: Not Found",
-"ashby/frenchagency: HTTP Error 404: Not Found",
-"lever/frenchagency: HTTP Error 404: Not Found"
+"greenhouse/thefrenchagencyprofessionalplacement: HTTP Error 404: Not Found",
+"ashby/thefrenchagencyprofessionalplacement: HTTP Error 404: Not Found",
+"lever/thefrenchagencyprofessionalplacement: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14203,15 +14142,15 @@
 "city": "Overland Park",
 "swe_flag": false,
 "errors": [
-"greenhouse/black-veatch: HTTP Error 404: Not Found",
-"ashby/black-veatch: HTTP Error 404: Not Found",
-"lever/black-veatch: HTTP Error 404: Not Found",
+"greenhouse/black-and-veatch: HTTP Error 404: Not Found",
+"ashby/black-and-veatch: HTTP Error 404: Not Found",
+"lever/black-and-veatch: HTTP Error 404: Not Found",
 "greenhouse/blackveatch: HTTP Error 404: Not Found",
 "ashby/blackveatch: HTTP Error 404: Not Found",
 "lever/blackveatch: HTTP Error 404: Not Found",
-"greenhouse/black-and-veatch: HTTP Error 404: Not Found",
-"ashby/black-and-veatch: HTTP Error 404: Not Found",
-"lever/black-and-veatch: HTTP Error 404: Not Found"
+"greenhouse/black-veatch: HTTP Error 404: Not Found",
+"ashby/black-veatch: HTTP Error 404: Not Found",
+"lever/black-veatch: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14291,15 +14230,15 @@
 "city": "Milwaukee",
 "swe_flag": true,
 "errors": [
-"greenhouse/amla: HTTP Error 404: Not Found",
-"ashby/amla: HTTP Error 404: Not Found",
-"lever/amla: HTTP Error 404: Not Found",
 "greenhouse/amla-commerce: HTTP Error 404: Not Found",
 "ashby/amla-commerce: HTTP Error 404: Not Found",
 "lever/amla-commerce: HTTP Error 404: Not Found",
 "greenhouse/amlacommerce: HTTP Error 404: Not Found",
 "ashby/amlacommerce: HTTP Error 404: Not Found",
-"lever/amlacommerce: HTTP Error 404: Not Found"
+"lever/amlacommerce: HTTP Error 404: Not Found",
+"greenhouse/amla: HTTP Error 404: Not Found",
+"ashby/amla: HTTP Error 404: Not Found",
+"lever/amla: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14385,11 +14324,6 @@
 "employees": 112,
 "city": "Toronto",
 "swe_flag": true,
-"errors": [
-"greenhouse/trolleyhq: HTTP Error 404: Not Found",
-"ashby/trolleyhq: HTTP Error 404: Not Found",
-"lever/trolleyhq: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "trolley",
@@ -14424,9 +14358,6 @@
 "city": "New York",
 "swe_flag": true,
 "errors": [
-"greenhouse/atomicinvest: HTTP Error 404: Not Found",
-"ashby/atomicinvest: HTTP Error 404: Not Found",
-"lever/atomicinvest: HTTP Error 404: Not Found",
 "greenhouse/atomic-invest: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -14445,12 +14376,12 @@
 "city": "New York",
 "swe_flag": false,
 "errors": [
-"greenhouse/digital-remedy: HTTP Error 404: Not Found",
-"ashby/digital-remedy: HTTP Error 404: Not Found",
-"lever/digital-remedy: HTTP Error 404: Not Found",
 "greenhouse/digitalremedy: HTTP Error 404: Not Found",
 "ashby/digitalremedy: HTTP Error 404: Not Found",
-"lever/digitalremedy: HTTP Error 404: Not Found"
+"lever/digitalremedy: HTTP Error 404: Not Found",
+"greenhouse/digital-remedy: HTTP Error 404: Not Found",
+"ashby/digital-remedy: HTTP Error 404: Not Found",
+"lever/digital-remedy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14568,14 +14499,13 @@
 "employees": 5,
 "city": "Los Angeles",
 "swe_flag": true,
-"page_error": "<urlopen error [Errno -2] Name or service not known>",
 "errors": [
-"greenhouse/archimedes: HTTP Error 404: Not Found",
-"ashby/archimedes: HTTP Error 404: Not Found",
-"lever/archimedes: HTTP Error 404: Not Found",
 "greenhouse/archimedesfi: HTTP Error 404: Not Found",
 "ashby/archimedesfi: HTTP Error 404: Not Found",
-"lever/archimedesfi: HTTP Error 404: Not Found"
+"lever/archimedesfi: HTTP Error 404: Not Found",
+"greenhouse/archimedes: HTTP Error 404: Not Found",
+"ashby/archimedes: HTTP Error 404: Not Found",
+"lever/archimedes: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14591,12 +14521,12 @@
 "greenhouse/costco-it: HTTP Error 404: Not Found",
 "ashby/costco-it: HTTP Error 404: Not Found",
 "lever/costco-it: HTTP Error 404: Not Found",
-"greenhouse/costcoit: HTTP Error 404: Not Found",
-"ashby/costcoit: HTTP Error 404: Not Found",
-"lever/costcoit: HTTP Error 404: Not Found",
 "greenhouse/costco-weareit: HTTP Error 404: Not Found",
 "ashby/costco-weareit: HTTP Error 404: Not Found",
-"lever/costco-weareit: HTTP Error 404: Not Found"
+"lever/costco-weareit: HTTP Error 404: Not Found",
+"greenhouse/costcoit: HTTP Error 404: Not Found",
+"ashby/costcoit: HTTP Error 404: Not Found",
+"lever/costcoit: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14627,7 +14557,7 @@
 "ats": "ashby",
 "slug": "nirvana",
 "how": "page",
-"total": 8,
+"total": 9,
 "swe_us": 0
 },
 {
@@ -14714,12 +14644,12 @@
 "city": "Southfield",
 "swe_flag": false,
 "errors": [
-"greenhouse/plantemoran: HTTP Error 404: Not Found",
-"ashby/plantemoran: HTTP Error 404: Not Found",
-"lever/plantemoran: HTTP Error 404: Not Found",
 "greenhouse/plante-moran: HTTP Error 404: Not Found",
 "ashby/plante-moran: HTTP Error 404: Not Found",
-"lever/plante-moran: HTTP Error 404: Not Found"
+"lever/plante-moran: HTTP Error 404: Not Found",
+"greenhouse/plantemoran: HTTP Error 404: Not Found",
+"ashby/plantemoran: HTTP Error 404: Not Found",
+"lever/plantemoran: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14762,15 +14692,15 @@
 "city": "Cupertino",
 "swe_flag": true,
 "errors": [
+"greenhouse/beezwax: HTTP Error 404: Not Found",
+"ashby/beezwax: HTTP Error 404: Not Found",
+"lever/beezwax: HTTP Error 404: Not Found",
 "greenhouse/beezwax-datatools: HTTP Error 404: Not Found",
 "ashby/beezwax-datatools: HTTP Error 404: Not Found",
 "lever/beezwax-datatools: HTTP Error 404: Not Found",
 "greenhouse/beezwaxdatatools: HTTP Error 404: Not Found",
 "ashby/beezwaxdatatools: HTTP Error 404: Not Found",
-"lever/beezwaxdatatools: HTTP Error 404: Not Found",
-"greenhouse/beezwax: HTTP Error 404: Not Found",
-"ashby/beezwax: HTTP Error 404: Not Found",
-"lever/beezwax: HTTP Error 404: Not Found"
+"lever/beezwaxdatatools: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14783,6 +14713,9 @@
 "city": "Netanya",
 "swe_flag": false,
 "errors": [
+"greenhouse/novidea-software: HTTP Error 404: Not Found",
+"ashby/novidea-software: HTTP Error 404: Not Found",
+"lever/novidea-software: HTTP Error 404: Not Found",
 "greenhouse/novidea: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -14925,12 +14858,12 @@
 "city": "Plantation",
 "swe_flag": false,
 "errors": [
-"greenhouse/chewy-com: HTTP Error 404: Not Found",
-"ashby/chewy-com: HTTP Error 404: Not Found",
-"lever/chewy-com: HTTP Error 404: Not Found",
 "greenhouse/chewy: HTTP Error 404: Not Found",
 "ashby/chewy: HTTP Error 404: Not Found",
-"lever/chewy: HTTP Error 404: Not Found"
+"lever/chewy: HTTP Error 404: Not Found",
+"greenhouse/chewy-com: HTTP Error 404: Not Found",
+"ashby/chewy-com: HTTP Error 404: Not Found",
+"lever/chewy-com: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -14992,15 +14925,15 @@
 "swe_flag": false,
 "errors": [
 "recruitee/https://www.publitas.com: HTTP Error 404: Not Found",
-"greenhouse/publitas: HTTP Error 404: Not Found",
-"ashby/publitas: HTTP Error 404: Not Found",
-"lever/publitas: HTTP Error 404: Not Found",
+"greenhouse/publitas-com: HTTP Error 404: Not Found",
+"ashby/publitas-com: HTTP Error 404: Not Found",
+"lever/publitas-com: HTTP Error 404: Not Found",
 "greenhouse/publitascom: HTTP Error 404: Not Found",
 "ashby/publitascom: HTTP Error 404: Not Found",
 "lever/publitascom: HTTP Error 404: Not Found",
-"greenhouse/publitas-com: HTTP Error 404: Not Found",
-"ashby/publitas-com: HTTP Error 404: Not Found",
-"lever/publitas-com: HTTP Error 404: Not Found"
+"greenhouse/publitas: HTTP Error 404: Not Found",
+"ashby/publitas: HTTP Error 404: Not Found",
+"lever/publitas: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15079,7 +15012,7 @@
 "ats": "ashby",
 "slug": "swarmaero",
 "how": "listed",
-"total": 27,
+"total": 26,
 "swe_us": 10
 },
 {
@@ -15201,15 +15134,15 @@
 "city": null,
 "swe_flag": false,
 "errors": [
-"greenhouse/axe-staffing-recruiting: HTTP Error 404: Not Found",
-"ashby/axe-staffing-recruiting: HTTP Error 404: Not Found",
-"lever/axe-staffing-recruiting: HTTP Error 404: Not Found",
 "greenhouse/axestaffingrecruiting: HTTP Error 404: Not Found",
 "ashby/axestaffingrecruiting: HTTP Error 404: Not Found",
 "lever/axestaffingrecruiting: HTTP Error 404: Not Found",
 "greenhouse/axerecruiting: HTTP Error 404: Not Found",
 "ashby/axerecruiting: HTTP Error 404: Not Found",
-"lever/axerecruiting: HTTP Error 404: Not Found"
+"lever/axerecruiting: HTTP Error 404: Not Found",
+"greenhouse/axe-staffing-recruiting: HTTP Error 404: Not Found",
+"ashby/axe-staffing-recruiting: HTTP Error 404: Not Found",
+"lever/axe-staffing-recruiting: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15255,12 +15188,12 @@
 "city": "Los Altos",
 "swe_flag": false,
 "errors": [
-"greenhouse/flexcollegeprep: HTTP Error 404: Not Found",
-"ashby/flexcollegeprep: HTTP Error 404: Not Found",
-"lever/flexcollegeprep: HTTP Error 404: Not Found",
 "greenhouse/flex-college-prep: HTTP Error 404: Not Found",
 "ashby/flex-college-prep: HTTP Error 404: Not Found",
-"lever/flex-college-prep: HTTP Error 404: Not Found"
+"lever/flex-college-prep: HTTP Error 404: Not Found",
+"greenhouse/flexcollegeprep: HTTP Error 404: Not Found",
+"ashby/flexcollegeprep: HTTP Error 404: Not Found",
+"lever/flexcollegeprep: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15344,11 +15277,11 @@
 "city": "Claymont",
 "swe_flag": false,
 "errors": [
-"greenhouse/canopy: HTTP Error 404: Not Found",
-"lever/canopy: HTTP Error 404: Not Found",
 "greenhouse/canopyservicing: HTTP Error 404: Not Found",
 "ashby/canopyservicing: HTTP Error 404: Not Found",
-"lever/canopyservicing: HTTP Error 404: Not Found"
+"lever/canopyservicing: HTTP Error 404: Not Found",
+"greenhouse/canopy: HTTP Error 404: Not Found",
+"lever/canopy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15379,12 +15312,12 @@
 "greenhouse/grantthornton: HTTP Error 404: Not Found",
 "ashby/grantthornton: HTTP Error 404: Not Found",
 "lever/grantthornton: HTTP Error 404: Not Found",
-"greenhouse/grant-thornton-us: HTTP Error 404: Not Found",
-"ashby/grant-thornton-us: HTTP Error 404: Not Found",
-"lever/grant-thornton-us: HTTP Error 404: Not Found",
 "greenhouse/grant-thornton: HTTP Error 404: Not Found",
 "ashby/grant-thornton: HTTP Error 404: Not Found",
-"lever/grant-thornton: HTTP Error 404: Not Found"
+"lever/grant-thornton: HTTP Error 404: Not Found",
+"greenhouse/grant-thornton-us: HTTP Error 404: Not Found",
+"ashby/grant-thornton-us: HTTP Error 404: Not Found",
+"lever/grant-thornton-us: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15431,7 +15364,7 @@
 "greenhouse/leidos: HTTP Error 404: Not Found",
 "ashby/leidos: HTTP Error 404: Not Found",
 "lever/leidos: HTTP Error 404: Not Found",
-"greenhouse/kudu-dynamics: HTTP Error 404: Not Found",
+"greenhouse/kudu-dynamics: HTTP Error 429: Too Many Requests",
 "ashby/kudu-dynamics: HTTP Error 404: Not Found",
 "lever/kudu-dynamics: HTTP Error 404: Not Found",
 "greenhouse/kududynamics: HTTP Error 404: Not Found",
@@ -15449,15 +15382,15 @@
 "city": "Mountain View",
 "swe_flag": true,
 "errors": [
+"greenhouse/x: HTTP Error 404: Not Found",
+"ashby/x: HTTP Error 404: Not Found",
+"lever/x: HTTP Error 404: Not Found",
 "greenhouse/x-the-moonshot-factory: HTTP Error 404: Not Found",
 "ashby/x-the-moonshot-factory: HTTP Error 404: Not Found",
 "lever/x-the-moonshot-factory: HTTP Error 404: Not Found",
 "greenhouse/xthemoonshotfactory: HTTP Error 404: Not Found",
 "ashby/xthemoonshotfactory: HTTP Error 404: Not Found",
-"lever/xthemoonshotfactory: HTTP Error 404: Not Found",
-"greenhouse/x: HTTP Error 404: Not Found",
-"ashby/x: HTTP Error 404: Not Found",
-"lever/x: HTTP Error 404: Not Found"
+"lever/xthemoonshotfactory: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15577,6 +15510,11 @@
 "employees": 362,
 "city": "Austin",
 "swe_flag": false,
+"errors": [
+"greenhouse/inmarket_1: HTTP Error 404: Not Found",
+"ashby/inmarket_1: HTTP Error 404: Not Found",
+"lever/inmarket_1: HTTP Error 404: Not Found"
+],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "inmarket",
@@ -15593,12 +15531,12 @@
 "city": "Edinburgh",
 "swe_flag": true,
 "errors": [
-"greenhouse/getstoryteller: HTTP Error 404: Not Found",
-"ashby/getstoryteller: HTTP Error 404: Not Found",
-"lever/getstoryteller: HTTP Error 404: Not Found",
 "greenhouse/storyteller: HTTP Error 404: Not Found",
 "ashby/storyteller: HTTP Error 404: Not Found",
-"lever/storyteller: HTTP Error 404: Not Found"
+"lever/storyteller: HTTP Error 404: Not Found",
+"greenhouse/getstoryteller: HTTP Error 404: Not Found",
+"ashby/getstoryteller: HTTP Error 404: Not Found",
+"lever/getstoryteller: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15641,12 +15579,12 @@
 "city": "Moline",
 "swe_flag": false,
 "errors": [
-"greenhouse/john-deere: HTTP Error 404: Not Found",
-"ashby/john-deere: HTTP Error 404: Not Found",
-"lever/john-deere: HTTP Error 404: Not Found",
 "greenhouse/johndeere: HTTP Error 404: Not Found",
 "ashby/johndeere: HTTP Error 404: Not Found",
-"lever/johndeere: HTTP Error 404: Not Found"
+"lever/johndeere: HTTP Error 404: Not Found",
+"greenhouse/john-deere: HTTP Error 404: Not Found",
+"ashby/john-deere: HTTP Error 404: Not Found",
+"lever/john-deere: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15673,16 +15611,17 @@
 "employees": 9,
 "city": "Calgary",
 "swe_flag": false,
+"page_error": "HTTP Error 520: <none>",
 "errors": [
-"greenhouse/leankor: HTTP Error 404: Not Found",
+"greenhouse/leankor: HTTP Error 429: Too Many Requests",
 "ashby/leankor: HTTP Error 404: Not Found",
 "lever/leankor: HTTP Error 404: Not Found",
-"greenhouse/leankor-ai: HTTP Error 404: Not Found",
-"ashby/leankor-ai: HTTP Error 404: Not Found",
-"lever/leankor-ai: HTTP Error 404: Not Found",
 "greenhouse/leankorai: HTTP Error 404: Not Found",
 "ashby/leankorai: HTTP Error 404: Not Found",
-"lever/leankorai: HTTP Error 404: Not Found"
+"lever/leankorai: HTTP Error 404: Not Found",
+"greenhouse/leankor-ai: HTTP Error 404: Not Found",
+"ashby/leankor-ai: HTTP Error 404: Not Found",
+"lever/leankor-ai: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15710,12 +15649,12 @@
 "city": "Qu\u00e9bec",
 "swe_flag": false,
 "errors": [
-"greenhouse/kimobydealerengagementsystem: HTTP Error 404: Not Found",
-"ashby/kimobydealerengagementsystem: HTTP Error 404: Not Found",
-"lever/kimobydealerengagementsystem: HTTP Error 404: Not Found",
 "greenhouse/kimoby-dealer-engagement-system: HTTP Error 404: Not Found",
 "ashby/kimoby-dealer-engagement-system: HTTP Error 404: Not Found",
 "lever/kimoby-dealer-engagement-system: HTTP Error 404: Not Found",
+"greenhouse/kimobydealerengagementsystem: HTTP Error 404: Not Found",
+"ashby/kimobydealerengagementsystem: HTTP Error 404: Not Found",
+"lever/kimobydealerengagementsystem: HTTP Error 404: Not Found",
 "greenhouse/kimoby: HTTP Error 404: Not Found",
 "ashby/kimoby: HTTP Error 404: Not Found",
 "lever/kimoby: HTTP Error 404: Not Found"
@@ -15762,12 +15701,12 @@
 "city": "London",
 "swe_flag": true,
 "errors": [
-"greenhouse/nodes-links: HTTP Error 404: Not Found",
-"ashby/nodes-links: HTTP Error 404: Not Found",
-"lever/nodes-links: HTTP Error 404: Not Found",
 "greenhouse/nodeslinks: HTTP Error 404: Not Found",
 "ashby/nodeslinks: HTTP Error 404: Not Found",
-"lever/nodeslinks: HTTP Error 404: Not Found"
+"lever/nodeslinks: HTTP Error 404: Not Found",
+"greenhouse/nodes-links: HTTP Error 429: Too Many Requests",
+"ashby/nodes-links: HTTP Error 404: Not Found",
+"lever/nodes-links: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15891,15 +15830,15 @@
 "city": "Coraopolis",
 "swe_flag": true,
 "errors": [
-"greenhouse/dickssportinggoods: HTTP Error 404: Not Found",
-"ashby/dickssportinggoods: HTTP Error 404: Not Found",
-"lever/dickssportinggoods: HTTP Error 404: Not Found",
 "greenhouse/dick-s-sporting-goods: HTTP Error 404: Not Found",
 "ashby/dick-s-sporting-goods: HTTP Error 404: Not Found",
 "lever/dick-s-sporting-goods: HTTP Error 404: Not Found",
 "greenhouse/dick: HTTP Error 404: Not Found",
 "ashby/dick: HTTP Error 404: Not Found",
-"lever/dick: HTTP Error 404: Not Found"
+"lever/dick: HTTP Error 404: Not Found",
+"greenhouse/dickssportinggoods: HTTP Error 429: Too Many Requests",
+"ashby/dickssportinggoods: HTTP Error 404: Not Found",
+"lever/dickssportinggoods: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15912,15 +15851,15 @@
 "city": "Phoenix",
 "swe_flag": false,
 "errors": [
+"greenhouse/republic-services: HTTP Error 404: Not Found",
+"ashby/republic-services: HTTP Error 404: Not Found",
+"lever/republic-services: HTTP Error 404: Not Found",
 "greenhouse/republicservices: HTTP Error 404: Not Found",
 "ashby/republicservices: HTTP Error 404: Not Found",
 "lever/republicservices: HTTP Error 404: Not Found",
 "greenhouse/republic-services-inc: HTTP Error 404: Not Found",
 "ashby/republic-services-inc: HTTP Error 404: Not Found",
-"lever/republic-services-inc: HTTP Error 404: Not Found",
-"greenhouse/republic-services: HTTP Error 404: Not Found",
-"ashby/republic-services: HTTP Error 404: Not Found",
-"lever/republic-services: HTTP Error 404: Not Found"
+"lever/republic-services-inc: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -15936,7 +15875,7 @@
 "greenhouse/scopicsoftware: HTTP Error 404: Not Found",
 "ashby/scopicsoftware: HTTP Error 404: Not Found",
 "lever/scopicsoftware: HTTP Error 404: Not Found",
-"greenhouse/scopic: HTTP Error 404: Not Found",
+"greenhouse/scopic: HTTP Error 429: Too Many Requests",
 "ashby/scopic: HTTP Error 404: Not Found",
 "lever/scopic: HTTP Error 404: Not Found"
 ],
@@ -15969,7 +15908,7 @@
 "greenhouse/rewiringamerica: HTTP Error 404: Not Found",
 "ashby/rewiringamerica: HTTP Error 404: Not Found",
 "lever/rewiringamerica: HTTP Error 404: Not Found",
-"greenhouse/rewiring-america: HTTP Error 404: Not Found",
+"greenhouse/rewiring-america: HTTP Error 429: Too Many Requests",
 "ashby/rewiring-america: HTTP Error 404: Not Found",
 "lever/rewiring-america: HTTP Error 404: Not Found"
 ],
@@ -15987,12 +15926,12 @@
 "greenhouse/vicassoweaccelerateservice: HTTP Error 404: Not Found",
 "ashby/vicassoweaccelerateservice: HTTP Error 404: Not Found",
 "lever/vicassoweaccelerateservice: HTTP Error 404: Not Found",
+"greenhouse/vicasso-we-accelerate-service: HTTP Error 429: Too Many Requests",
+"ashby/vicasso-we-accelerate-service: HTTP Error 404: Not Found",
+"lever/vicasso-we-accelerate-service: HTTP Error 404: Not Found",
 "greenhouse/vicasso: HTTP Error 404: Not Found",
 "ashby/vicasso: HTTP Error 404: Not Found",
-"lever/vicasso: HTTP Error 404: Not Found",
-"greenhouse/vicasso-we-accelerate-service: HTTP Error 404: Not Found",
-"ashby/vicasso-we-accelerate-service: HTTP Error 404: Not Found",
-"lever/vicasso-we-accelerate-service: HTTP Error 404: Not Found"
+"lever/vicasso: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16021,6 +15960,7 @@
 "city": "San Francisco",
 "swe_flag": true,
 "errors": [
+"greenhouse/zerocater: HTTP Error 429: Too Many Requests",
 "ashby/zerocater: HTTP Error 404: Not Found",
 "lever/zerocater: HTTP Error 404: Not Found"
 ],
@@ -16038,7 +15978,7 @@
 "ats": "greenhouse",
 "slug": "roo",
 "how": "listed",
-"total": 13,
+"total": 14,
 "swe_us": 1
 },
 {
@@ -16102,7 +16042,7 @@
 "greenhouse/cvs-health: HTTP Error 404: Not Found",
 "ashby/cvs-health: HTTP Error 404: Not Found",
 "lever/cvs-health: HTTP Error 404: Not Found",
-"greenhouse/cvshealth: HTTP Error 404: Not Found",
+"greenhouse/cvshealth: HTTP Error 429: Too Many Requests",
 "ashby/cvshealth: HTTP Error 404: Not Found",
 "lever/cvshealth: HTTP Error 404: Not Found"
 ],
@@ -16132,7 +16072,7 @@
 "city": "Chicago",
 "swe_flag": false,
 "errors": [
-"greenhouse/provi: HTTP Error 404: Not Found",
+"greenhouse/provi: HTTP Error 429: Too Many Requests",
 "ashby/provi: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
@@ -16148,7 +16088,7 @@
 "errors": [
 "teamtailor/https://app.teamtailor.com: mismatched tag: line 32, column 4",
 "teamtailor/https://www.teamtailor.com: HTTP Error 404: Not Found",
-"greenhouse/pulsenics: HTTP Error 404: Not Found",
+"greenhouse/pulsenics: HTTP Error 429: Too Many Requests",
 "ashby/pulsenics: HTTP Error 404: Not Found",
 "lever/pulsenics: HTTP Error 404: Not Found"
 ],
@@ -16193,7 +16133,7 @@
 "city": "Boston",
 "swe_flag": false,
 "errors": [
-"greenhouse/flexcar: HTTP Error 404: Not Found",
+"greenhouse/flexcar: HTTP Error 429: Too Many Requests",
 "ashby/flexcar: HTTP Error 404: Not Found",
 "lever/flexcar: HTTP Error 404: Not Found"
 ],
@@ -16208,7 +16148,7 @@
 "city": "Brookline",
 "swe_flag": true,
 "errors": [
-"greenhouse/preply: HTTP Error 404: Not Found"
+"greenhouse/preply: HTTP Error 429: Too Many Requests"
 ],
 "status": "ok",
 "ats": "ashby",
@@ -16226,7 +16166,7 @@
 "city": "London",
 "swe_flag": false,
 "errors": [
-"greenhouse/storfund: HTTP Error 404: Not Found",
+"greenhouse/storfund: HTTP Error 429: Too Many Requests",
 "ashby/storfund: HTTP Error 404: Not Found",
 "lever/storfund: HTTP Error 404: Not Found"
 ],
@@ -16242,7 +16182,7 @@
 "swe_flag": false,
 "errors": [
 "recruitee/vervegroup: HTTP Error 404: Not Found",
-"greenhouse/vervegroup: HTTP Error 404: Not Found",
+"greenhouse/vervegroup: HTTP Error 429: Too Many Requests",
 "ashby/vervegroup: HTTP Error 404: Not Found",
 "lever/vervegroup: HTTP Error 404: Not Found",
 "greenhouse/match2one: HTTP Error 404: Not Found",
@@ -16259,12 +16199,12 @@
 "employees": 3101,
 "city": "San Francisco",
 "swe_flag": true,
-"status": "ok",
-"ats": "greenhouse",
-"slug": "affirm",
-"how": "listed",
-"total": 199,
-"swe_us": 36
+"errors": [
+"greenhouse/affirm: HTTP Error 429: Too Many Requests",
+"ashby/affirm: HTTP Error 404: Not Found",
+"lever/affirm: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "reczFiOey5fhUXiZs",
@@ -16275,12 +16215,12 @@
 "city": "Mokena",
 "swe_flag": false,
 "errors": [
+"greenhouse/aamedicalstore: HTTP Error 429: Too Many Requests",
+"ashby/aamedicalstore: HTTP Error 404: Not Found",
+"lever/aamedicalstore: HTTP Error 404: Not Found",
 "greenhouse/authorizedacquisitions: HTTP Error 404: Not Found",
 "ashby/authorizedacquisitions: HTTP Error 404: Not Found",
 "lever/authorizedacquisitions: HTTP Error 404: Not Found",
-"greenhouse/aamedicalstore: HTTP Error 404: Not Found",
-"ashby/aamedicalstore: HTTP Error 404: Not Found",
-"lever/aamedicalstore: HTTP Error 404: Not Found",
 "greenhouse/authorized-acquisitions: HTTP Error 404: Not Found",
 "ashby/authorized-acquisitions: HTTP Error 404: Not Found",
 "lever/authorized-acquisitions: HTTP Error 404: Not Found"
@@ -16296,6 +16236,7 @@
 "city": "Radnor",
 "swe_flag": false,
 "errors": [
+"greenhouse/relaynetwork: HTTP Error 429: Too Many Requests",
 "ashby/relaynetwork: HTTP Error 404: Not Found",
 "lever/relaynetwork: HTTP Error 404: Not Found",
 "greenhouse/relay-network: HTTP Error 404: Not Found",
@@ -16313,7 +16254,7 @@
 "city": "Esbjerg",
 "swe_flag": false,
 "errors": [
-"greenhouse/creditro: HTTP Error 404: Not Found",
+"greenhouse/creditro: HTTP Error 429: Too Many Requests",
 "ashby/creditro: HTTP Error 404: Not Found",
 "lever/creditro: HTTP Error 404: Not Found"
 ],
@@ -16358,12 +16299,12 @@
 "city": "Boulder",
 "swe_flag": false,
 "errors": [
-"greenhouse/elephant-energy: HTTP Error 404: Not Found",
-"ashby/elephant-energy: HTTP Error 404: Not Found",
-"lever/elephant-energy: HTTP Error 404: Not Found",
 "greenhouse/elephantenergy: HTTP Error 404: Not Found",
 "ashby/elephantenergy: HTTP Error 404: Not Found",
-"lever/elephantenergy: HTTP Error 404: Not Found"
+"lever/elephantenergy: HTTP Error 404: Not Found",
+"greenhouse/elephant-energy: HTTP Error 404: Not Found",
+"ashby/elephant-energy: HTTP Error 404: Not Found",
+"lever/elephant-energy: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16375,16 +16316,12 @@
 "employees": 1291,
 "city": "Fairfax",
 "swe_flag": false,
-"errors": [
-"workday/customink.wd5.myworkdayjobs.com/CustomInk: HTTP Error 429: Too Many Requests",
-"greenhouse/custom-ink: HTTP Error 404: Not Found",
-"ashby/custom-ink: HTTP Error 404: Not Found",
-"lever/custom-ink: HTTP Error 404: Not Found",
-"greenhouse/customink: HTTP Error 404: Not Found",
-"ashby/customink: HTTP Error 404: Not Found",
-"lever/customink: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "customink.wd5.myworkdayjobs.com/CustomInk",
+"how": "listed",
+"total": 1,
+"swe_us": 0
 },
 {
 "id": "recBjGu2CItpLYJ50",
@@ -16434,15 +16371,15 @@
 "city": "Manchester",
 "swe_flag": false,
 "errors": [
-"greenhouse/sixflow: HTTP Error 404: Not Found",
-"ashby/sixflow: HTTP Error 404: Not Found",
-"lever/sixflow: HTTP Error 404: Not Found",
 "greenhouse/six-flow: HTTP Error 404: Not Found",
 "ashby/six-flow: HTTP Error 404: Not Found",
 "lever/six-flow: HTTP Error 404: Not Found",
 "greenhouse/sixandflow: HTTP Error 404: Not Found",
 "ashby/sixandflow: HTTP Error 404: Not Found",
-"lever/sixandflow: HTTP Error 404: Not Found"
+"lever/sixandflow: HTTP Error 404: Not Found",
+"greenhouse/sixflow: HTTP Error 404: Not Found",
+"ashby/sixflow: HTTP Error 404: Not Found",
+"lever/sixflow: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16485,10 +16422,7 @@
 "city": "Amsterdam",
 "swe_flag": true,
 "errors": [
-"workday/relx.wd3.myworkdayjobs.com/en-US/ElsevierJobs: HTTP Error 429: Too Many Requests",
-"greenhouse/relx: HTTP Error 404: Not Found",
-"ashby/relx: HTTP Error 404: Not Found",
-"lever/relx: HTTP Error 404: Not Found"
+"workday/relx.wd3.myworkdayjobs.com/en-US/ElsevierJobs: HTTP Error 429: Too Many Requests"
 ],
 "status": "ok",
 "ats": "greenhouse",
@@ -16527,12 +16461,12 @@
 "city": "New York",
 "swe_flag": false,
 "errors": [
-"greenhouse/1800accountant: HTTP Error 404: Not Found",
-"ashby/1800accountant: HTTP Error 404: Not Found",
-"lever/1800accountant: HTTP Error 404: Not Found",
 "greenhouse/1-800accountant: HTTP Error 404: Not Found",
 "ashby/1-800accountant: HTTP Error 404: Not Found",
-"lever/1-800accountant: HTTP Error 404: Not Found"
+"lever/1-800accountant: HTTP Error 404: Not Found",
+"greenhouse/1800accountant: HTTP Error 404: Not Found",
+"ashby/1800accountant: HTTP Error 404: Not Found",
+"lever/1800accountant: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16561,11 +16495,11 @@
 "swe_flag": true,
 "errors": [
 "ashby/woflow: HTTP Error 404: Not Found",
+"greenhouse/woflow: HTTP Error 404: Not Found",
+"lever/woflow: HTTP Error 404: Not Found",
 "greenhouse/ashbyhq: HTTP Error 404: Not Found",
 "ashby/ashbyhq: HTTP Error 404: Not Found",
-"lever/ashbyhq: HTTP Error 404: Not Found",
-"greenhouse/woflow: HTTP Error 404: Not Found",
-"lever/woflow: HTTP Error 404: Not Found"
+"lever/ashbyhq: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16698,15 +16632,15 @@
 "city": "Carmel",
 "swe_flag": false,
 "errors": [
-"greenhouse/cleanslatetechnologygroup: HTTP Error 404: Not Found",
-"ashby/cleanslatetechnologygroup: HTTP Error 404: Not Found",
-"lever/cleanslatetechnologygroup: HTTP Error 404: Not Found",
 "greenhouse/cleanslate-technology-group: HTTP Error 404: Not Found",
 "ashby/cleanslate-technology-group: HTTP Error 404: Not Found",
 "lever/cleanslate-technology-group: HTTP Error 404: Not Found",
 "greenhouse/cleanslatetg: HTTP Error 404: Not Found",
 "ashby/cleanslatetg: HTTP Error 404: Not Found",
-"lever/cleanslatetg: HTTP Error 404: Not Found"
+"lever/cleanslatetg: HTTP Error 404: Not Found",
+"greenhouse/cleanslatetechnologygroup: HTTP Error 404: Not Found",
+"ashby/cleanslatetechnologygroup: HTTP Error 404: Not Found",
+"lever/cleanslatetechnologygroup: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16718,16 +16652,11 @@
 "employees": 3325,
 "city": "San Francisco",
 "swe_flag": false,
-"errors": [
-"greenhouse/one-medical: HTTP Error 404: Not Found",
-"ashby/one-medical: HTTP Error 404: Not Found",
-"lever/one-medical: HTTP Error 404: Not Found"
-],
 "status": "ok",
 "ats": "greenhouse",
 "slug": "onemedical",
 "how": "guessed",
-"total": 278,
+"total": 279,
 "swe_us": 0
 },
 {
@@ -16739,15 +16668,15 @@
 "city": "Dublin",
 "swe_flag": false,
 "errors": [
+"greenhouse/pm-group: HTTP Error 404: Not Found",
+"ashby/pm-group: HTTP Error 404: Not Found",
+"lever/pm-group: HTTP Error 404: Not Found",
 "greenhouse/pmgroup: HTTP Error 404: Not Found",
 "ashby/pmgroup: HTTP Error 404: Not Found",
 "lever/pmgroup: HTTP Error 404: Not Found",
 "greenhouse/pm-group_165501: HTTP Error 404: Not Found",
 "ashby/pm-group_165501: HTTP Error 404: Not Found",
-"lever/pm-group_165501: HTTP Error 404: Not Found",
-"greenhouse/pm-group: HTTP Error 404: Not Found",
-"ashby/pm-group: HTTP Error 404: Not Found",
-"lever/pm-group: HTTP Error 404: Not Found"
+"lever/pm-group_165501: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16791,6 +16720,7 @@
 "city": "St Louis Park",
 "swe_flag": false,
 "errors": [
+"rippling/demand-chain: HTTP Error 403: Forbidden",
 "greenhouse/demandchain: HTTP Error 404: Not Found",
 "ashby/demandchain: HTTP Error 404: Not Found",
 "lever/demandchain: HTTP Error 404: Not Found",
@@ -16809,12 +16739,12 @@
 "city": "Grapevine",
 "swe_flag": false,
 "errors": [
-"greenhouse/venntechnology: HTTP Error 404: Not Found",
-"ashby/venntechnology: HTTP Error 404: Not Found",
-"lever/venntechnology: HTTP Error 404: Not Found",
 "greenhouse/venn-technology: HTTP Error 404: Not Found",
 "ashby/venn-technology: HTTP Error 404: Not Found",
-"lever/venn-technology: HTTP Error 404: Not Found"
+"lever/venn-technology: HTTP Error 404: Not Found",
+"greenhouse/venntechnology: HTTP Error 404: Not Found",
+"ashby/venntechnology: HTTP Error 404: Not Found",
+"lever/venntechnology: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16872,12 +16802,12 @@
 "city": "Houston",
 "swe_flag": false,
 "errors": [
-"greenhouse/mre-consulting: HTTP Error 404: Not Found",
-"ashby/mre-consulting: HTTP Error 404: Not Found",
-"lever/mre-consulting: HTTP Error 404: Not Found",
 "greenhouse/mreconsulting: HTTP Error 404: Not Found",
 "ashby/mreconsulting: HTTP Error 404: Not Found",
-"lever/mreconsulting: HTTP Error 404: Not Found"
+"lever/mreconsulting: HTTP Error 404: Not Found",
+"greenhouse/mre-consulting: HTTP Error 404: Not Found",
+"ashby/mre-consulting: HTTP Error 404: Not Found",
+"lever/mre-consulting: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16890,12 +16820,12 @@
 "city": "Hershey",
 "swe_flag": false,
 "errors": [
-"greenhouse/the-hershey-company: HTTP Error 404: Not Found",
-"ashby/the-hershey-company: HTTP Error 404: Not Found",
-"lever/the-hershey-company: HTTP Error 404: Not Found",
 "greenhouse/thehersheycompany: HTTP Error 404: Not Found",
 "ashby/thehersheycompany: HTTP Error 404: Not Found",
-"lever/thehersheycompany: HTTP Error 404: Not Found"
+"lever/thehersheycompany: HTTP Error 404: Not Found",
+"greenhouse/the-hershey-company: HTTP Error 404: Not Found",
+"ashby/the-hershey-company: HTTP Error 404: Not Found",
+"lever/the-hershey-company: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -16923,15 +16853,15 @@
 "city": "Hillsborough",
 "swe_flag": false,
 "errors": [
-"greenhouse/vbeyond-corporation: HTTP Error 404: Not Found",
-"ashby/vbeyond-corporation: HTTP Error 404: Not Found",
-"lever/vbeyond-corporation: HTTP Error 404: Not Found",
 "greenhouse/vbeyond: HTTP Error 404: Not Found",
 "ashby/vbeyond: HTTP Error 404: Not Found",
 "lever/vbeyond: HTTP Error 404: Not Found",
 "greenhouse/vbeyondcorporation: HTTP Error 404: Not Found",
 "ashby/vbeyondcorporation: HTTP Error 404: Not Found",
-"lever/vbeyondcorporation: HTTP Error 404: Not Found"
+"lever/vbeyondcorporation: HTTP Error 404: Not Found",
+"greenhouse/vbeyond-corporation: HTTP Error 404: Not Found",
+"ashby/vbeyond-corporation: HTTP Error 404: Not Found",
+"lever/vbeyond-corporation: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17061,15 +16991,15 @@
 "city": "Uniondale",
 "swe_flag": false,
 "errors": [
-"greenhouse/nygci: HTTP Error 404: Not Found",
-"ashby/nygci: HTTP Error 404: Not Found",
-"lever/nygci: HTTP Error 404: Not Found",
 "greenhouse/newyorkglobalconsultantsinc: HTTP Error 404: Not Found",
 "ashby/newyorkglobalconsultantsinc: HTTP Error 404: Not Found",
 "lever/newyorkglobalconsultantsinc: HTTP Error 404: Not Found",
 "greenhouse/new-york-global-consultants-inc: HTTP Error 404: Not Found",
 "ashby/new-york-global-consultants-inc: HTTP Error 404: Not Found",
-"lever/new-york-global-consultants-inc: HTTP Error 404: Not Found"
+"lever/new-york-global-consultants-inc: HTTP Error 404: Not Found",
+"greenhouse/nygci: HTTP Error 404: Not Found",
+"ashby/nygci: HTTP Error 404: Not Found",
+"lever/nygci: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17097,15 +17027,15 @@
 "city": "Orlando",
 "swe_flag": true,
 "errors": [
-"greenhouse/design-interactive: HTTP Error 404: Not Found",
-"ashby/design-interactive: HTTP Error 404: Not Found",
-"lever/design-interactive: HTTP Error 404: Not Found",
 "greenhouse/designinteractive: HTTP Error 404: Not Found",
 "ashby/designinteractive: HTTP Error 404: Not Found",
 "lever/designinteractive: HTTP Error 404: Not Found",
 "greenhouse/design-interactive-inc: HTTP Error 404: Not Found",
 "ashby/design-interactive-inc: HTTP Error 404: Not Found",
-"lever/design-interactive-inc: HTTP Error 404: Not Found"
+"lever/design-interactive-inc: HTTP Error 404: Not Found",
+"greenhouse/design-interactive: HTTP Error 404: Not Found",
+"ashby/design-interactive: HTTP Error 404: Not Found",
+"lever/design-interactive: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17140,12 +17070,12 @@
 "city": "New York",
 "swe_flag": false,
 "errors": [
-"greenhouse/tuckersfarmcorporation: HTTP Error 404: Not Found",
-"ashby/tuckersfarmcorporation: HTTP Error 404: Not Found",
-"lever/tuckersfarmcorporation: HTTP Error 404: Not Found",
 "greenhouse/tuckersfarm: HTTP Error 404: Not Found",
 "ashby/tuckersfarm: HTTP Error 404: Not Found",
 "lever/tuckersfarm: HTTP Error 404: Not Found",
+"greenhouse/tuckersfarmcorporation: HTTP Error 404: Not Found",
+"ashby/tuckersfarmcorporation: HTTP Error 404: Not Found",
+"lever/tuckersfarmcorporation: HTTP Error 404: Not Found",
 "greenhouse/tucker-s-farm-corporation: HTTP Error 404: Not Found",
 "ashby/tucker-s-farm-corporation: HTTP Error 404: Not Found",
 "lever/tucker-s-farm-corporation: HTTP Error 404: Not Found"
@@ -17272,15 +17202,15 @@
 "errors": [
 "teamtailor/https://app.teamtailor.com: mismatched tag: line 32, column 4",
 "teamtailor/https://www.teamtailor.com: HTTP Error 404: Not Found",
-"greenhouse/execviva: HTTP Error 404: Not Found",
-"ashby/execviva: HTTP Error 404: Not Found",
-"lever/execviva: HTTP Error 404: Not Found",
+"greenhouse/vivatalent: HTTP Error 404: Not Found",
+"ashby/vivatalent: HTTP Error 404: Not Found",
+"lever/vivatalent: HTTP Error 404: Not Found",
 "greenhouse/viva-talent: HTTP Error 404: Not Found",
 "ashby/viva-talent: HTTP Error 404: Not Found",
 "lever/viva-talent: HTTP Error 404: Not Found",
-"greenhouse/vivatalent: HTTP Error 404: Not Found",
-"ashby/vivatalent: HTTP Error 404: Not Found",
-"lever/vivatalent: HTTP Error 404: Not Found"
+"greenhouse/execviva: HTTP Error 404: Not Found",
+"ashby/execviva: HTTP Error 404: Not Found",
+"lever/execviva: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17294,11 +17224,11 @@
 "swe_flag": false,
 "errors": [
 "greenhouse/blockrenovation: HTTP Error 404: Not Found",
-"ashby/blockrenovation: HTTP Error 404: Not Found",
-"lever/blockrenovation: HTTP Error 404: Not Found",
 "greenhouse/block-renovation: HTTP Error 404: Not Found",
 "ashby/block-renovation: HTTP Error 404: Not Found",
-"lever/block-renovation: HTTP Error 404: Not Found"
+"lever/block-renovation: HTTP Error 404: Not Found",
+"ashby/blockrenovation: HTTP Error 404: Not Found",
+"lever/blockrenovation: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17380,12 +17310,12 @@
 "city": "Madison",
 "swe_flag": false,
 "errors": [
-"greenhouse/mid-west-family-madison: HTTP Error 404: Not Found",
-"ashby/mid-west-family-madison: HTTP Error 404: Not Found",
-"lever/mid-west-family-madison: HTTP Error 404: Not Found",
 "greenhouse/midwestfamilymadison: HTTP Error 404: Not Found",
 "ashby/midwestfamilymadison: HTTP Error 404: Not Found",
-"lever/midwestfamilymadison: HTTP Error 404: Not Found"
+"lever/midwestfamilymadison: HTTP Error 404: Not Found",
+"greenhouse/mid-west-family-madison: HTTP Error 404: Not Found",
+"ashby/mid-west-family-madison: HTTP Error 404: Not Found",
+"lever/mid-west-family-madison: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17398,12 +17328,12 @@
 "city": "Santa Clara",
 "swe_flag": true,
 "errors": [
-"greenhouse/percipientai: HTTP Error 404: Not Found",
-"ashby/percipientai: HTTP Error 404: Not Found",
-"lever/percipientai: HTTP Error 404: Not Found",
 "greenhouse/percipient-ai: HTTP Error 404: Not Found",
 "ashby/percipient-ai: HTTP Error 404: Not Found",
-"lever/percipient-ai: HTTP Error 404: Not Found"
+"lever/percipient-ai: HTTP Error 404: Not Found",
+"greenhouse/percipientai: HTTP Error 404: Not Found",
+"ashby/percipientai: HTTP Error 404: Not Found",
+"lever/percipientai: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17430,16 +17360,12 @@
 "employees": 1938,
 "city": "Little Rock",
 "swe_flag": false,
-"errors": [
-"workday/priorityoneinc.wd1.myworkdayjobs.com/Priority1: HTTP Error 429: Too Many Requests",
-"greenhouse/priority1: HTTP Error 404: Not Found",
-"ashby/priority1: HTTP Error 404: Not Found",
-"lever/priority1: HTTP Error 404: Not Found",
-"greenhouse/priorityoneinc: HTTP Error 404: Not Found",
-"ashby/priorityoneinc: HTTP Error 404: Not Found",
-"lever/priorityoneinc: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "priorityoneinc.wd1.myworkdayjobs.com/Priority1",
+"how": "listed",
+"total": 1,
+"swe_us": 0
 },
 {
 "id": "recDIzns5o4BbSDQX",
@@ -17451,15 +17377,15 @@
 "swe_flag": false,
 "errors": [
 "rippling/scratch-financial: HTTP Error 403: Forbidden",
-"greenhouse/scratchfinancial: HTTP Error 404: Not Found",
-"ashby/scratchfinancial: HTTP Error 404: Not Found",
-"lever/scratchfinancial: HTTP Error 404: Not Found",
+"greenhouse/ats: HTTP Error 404: Not Found",
+"ashby/ats: HTTP Error 404: Not Found",
+"lever/ats: HTTP Error 404: Not Found",
 "greenhouse/scratch-financial: HTTP Error 404: Not Found",
 "ashby/scratch-financial: HTTP Error 404: Not Found",
 "lever/scratch-financial: HTTP Error 404: Not Found",
-"greenhouse/ats: HTTP Error 404: Not Found",
-"ashby/ats: HTTP Error 404: Not Found",
-"lever/ats: HTTP Error 404: Not Found"
+"greenhouse/scratchfinancial: HTTP Error 404: Not Found",
+"ashby/scratchfinancial: HTTP Error 404: Not Found",
+"lever/scratchfinancial: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17528,12 +17454,12 @@
 "city": "Houston",
 "swe_flag": false,
 "errors": [
-"greenhouse/macrofab: HTTP Error 404: Not Found",
-"ashby/macrofab: HTTP Error 404: Not Found",
-"lever/macrofab: HTTP Error 404: Not Found",
 "greenhouse/macrofab-inc-: HTTP Error 404: Not Found",
 "ashby/macrofab-inc-: HTTP Error 404: Not Found",
-"lever/macrofab-inc-: HTTP Error 404: Not Found"
+"lever/macrofab-inc-: HTTP Error 404: Not Found",
+"greenhouse/macrofab: HTTP Error 404: Not Found",
+"ashby/macrofab: HTTP Error 404: Not Found",
+"lever/macrofab: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17579,12 +17505,12 @@
 "city": "Irvine",
 "swe_flag": false,
 "errors": [
-"greenhouse/build-staffing-group: HTTP Error 404: Not Found",
-"ashby/build-staffing-group: HTTP Error 404: Not Found",
-"lever/build-staffing-group: HTTP Error 404: Not Found",
 "greenhouse/buildstaffinggroup: HTTP Error 404: Not Found",
 "ashby/buildstaffinggroup: HTTP Error 404: Not Found",
 "lever/buildstaffinggroup: HTTP Error 404: Not Found",
+"greenhouse/build-staffing-group: HTTP Error 404: Not Found",
+"ashby/build-staffing-group: HTTP Error 404: Not Found",
+"lever/build-staffing-group: HTTP Error 404: Not Found",
 "greenhouse/buildstaffing: HTTP Error 404: Not Found",
 "ashby/buildstaffing: HTTP Error 404: Not Found",
 "lever/buildstaffing: HTTP Error 404: Not Found"
@@ -17599,12 +17525,17 @@
 "employees": 89,
 "city": "Remote",
 "swe_flag": false,
-"status": "ok",
-"ats": "lever",
-"slug": "marcopolo",
-"how": "listed",
-"total": 0,
-"swe_us": 0
+"errors": [
+"lever/marcopolo: HTTP Error 404: Not Found",
+"greenhouse/marco-polo: HTTP Error 404: Not Found",
+"ashby/marco-polo: HTTP Error 404: Not Found",
+"lever/marco-polo: HTTP Error 404: Not Found",
+"greenhouse/marcopolo: HTTP Error 404: Not Found",
+"ashby/marcopolo: HTTP Error 404: Not Found",
+"greenhouse/lever: HTTP Error 404: Not Found",
+"ashby/lever: HTTP Error 404: Not Found"
+],
+"status": "unresolved"
 },
 {
 "id": "recW7AM4nvKYFKNXv",
@@ -17690,15 +17621,15 @@
 "city": "Toronto",
 "swe_flag": false,
 "errors": [
-"greenhouse/rangleio: HTTP Error 404: Not Found",
-"ashby/rangleio: HTTP Error 404: Not Found",
-"lever/rangleio: HTTP Error 404: Not Found",
 "greenhouse/rangle-io: HTTP Error 404: Not Found",
 "ashby/rangle-io: HTTP Error 404: Not Found",
 "lever/rangle-io: HTTP Error 404: Not Found",
 "greenhouse/rangle: HTTP Error 404: Not Found",
 "ashby/rangle: HTTP Error 404: Not Found",
-"lever/rangle: HTTP Error 404: Not Found"
+"lever/rangle: HTTP Error 404: Not Found",
+"greenhouse/rangleio: HTTP Error 404: Not Found",
+"ashby/rangleio: HTTP Error 404: Not Found",
+"lever/rangleio: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17730,15 +17661,15 @@
 "city": "Peachtree City",
 "swe_flag": false,
 "errors": [
-"greenhouse/trulite-glass-aluminum-solutions: HTTP Error 404: Not Found",
-"ashby/trulite-glass-aluminum-solutions: HTTP Error 404: Not Found",
-"lever/trulite-glass-aluminum-solutions: HTTP Error 404: Not Found",
 "greenhouse/trulite-glass: HTTP Error 404: Not Found",
 "ashby/trulite-glass: HTTP Error 404: Not Found",
 "lever/trulite-glass: HTTP Error 404: Not Found",
 "greenhouse/truliteglassaluminumsolutions: HTTP Error 404: Not Found",
 "ashby/truliteglassaluminumsolutions: HTTP Error 404: Not Found",
-"lever/truliteglassaluminumsolutions: HTTP Error 404: Not Found"
+"lever/truliteglassaluminumsolutions: HTTP Error 404: Not Found",
+"greenhouse/trulite-glass-aluminum-solutions: HTTP Error 404: Not Found",
+"ashby/trulite-glass-aluminum-solutions: HTTP Error 404: Not Found",
+"lever/trulite-glass-aluminum-solutions: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17817,15 +17748,15 @@
 "city": "Houston",
 "swe_flag": false,
 "errors": [
-"greenhouse/tailored-brands-inc-: HTTP Error 404: Not Found",
-"ashby/tailored-brands-inc-: HTTP Error 404: Not Found",
-"lever/tailored-brands-inc-: HTTP Error 404: Not Found",
+"greenhouse/tailoredbrands: HTTP Error 404: Not Found",
+"ashby/tailoredbrands: HTTP Error 404: Not Found",
+"lever/tailoredbrands: HTTP Error 404: Not Found",
 "greenhouse/tailored-brands: HTTP Error 404: Not Found",
 "ashby/tailored-brands: HTTP Error 404: Not Found",
 "lever/tailored-brands: HTTP Error 404: Not Found",
-"greenhouse/tailoredbrands: HTTP Error 404: Not Found",
-"ashby/tailoredbrands: HTTP Error 404: Not Found",
-"lever/tailoredbrands: HTTP Error 404: Not Found"
+"greenhouse/tailored-brands-inc-: HTTP Error 404: Not Found",
+"ashby/tailored-brands-inc-: HTTP Error 404: Not Found",
+"lever/tailored-brands-inc-: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -17855,13 +17786,12 @@
 "employees": 494,
 "city": "Staples",
 "swe_flag": false,
-"errors": [
-"workday/sourcewell.wd1.myworkdayjobs.com/SWCareers: HTTP Error 429: Too Many Requests",
-"greenhouse/sourcewell: HTTP Error 404: Not Found",
-"ashby/sourcewell: HTTP Error 404: Not Found",
-"lever/sourcewell: HTTP Error 404: Not Found"
-],
-"status": "unresolved"
+"status": "ok",
+"ats": "workday",
+"slug": "sourcewell.wd1.myworkdayjobs.com/SWCareers",
+"how": "listed",
+"total": 1,
+"swe_us": 1
 },
 {
 "id": "rec3aHgfKqd3wnVOy",
@@ -18028,12 +17958,12 @@
 "city": "Vancouver",
 "swe_flag": false,
 "errors": [
-"greenhouse/noise-digital: HTTP Error 404: Not Found",
-"ashby/noise-digital: HTTP Error 404: Not Found",
-"lever/noise-digital: HTTP Error 404: Not Found",
 "greenhouse/noisedigital: HTTP Error 404: Not Found",
 "ashby/noisedigital: HTTP Error 404: Not Found",
-"lever/noisedigital: HTTP Error 404: Not Found"
+"lever/noisedigital: HTTP Error 404: Not Found",
+"greenhouse/noise-digital: HTTP Error 404: Not Found",
+"ashby/noise-digital: HTTP Error 404: Not Found",
+"lever/noise-digital: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -18049,12 +17979,12 @@
 "greenhouse/globallaserenrichment: HTTP Error 404: Not Found",
 "ashby/globallaserenrichment: HTTP Error 404: Not Found",
 "lever/globallaserenrichment: HTTP Error 404: Not Found",
-"greenhouse/global-laser-enrichment: HTTP Error 404: Not Found",
-"ashby/global-laser-enrichment: HTTP Error 404: Not Found",
-"lever/global-laser-enrichment: HTTP Error 404: Not Found",
 "greenhouse/gle-us: HTTP Error 404: Not Found",
 "ashby/gle-us: HTTP Error 404: Not Found",
-"lever/gle-us: HTTP Error 404: Not Found"
+"lever/gle-us: HTTP Error 404: Not Found",
+"greenhouse/global-laser-enrichment: HTTP Error 404: Not Found",
+"ashby/global-laser-enrichment: HTTP Error 404: Not Found",
+"lever/global-laser-enrichment: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -18118,12 +18048,12 @@
 "greenhouse/relevanthealthcare: HTTP Error 404: Not Found",
 "ashby/relevanthealthcare: HTTP Error 404: Not Found",
 "lever/relevanthealthcare: HTTP Error 404: Not Found",
-"greenhouse/relevant-healthcare: HTTP Error 404: Not Found",
-"ashby/relevant-healthcare: HTTP Error 404: Not Found",
-"lever/relevant-healthcare: HTTP Error 404: Not Found",
 "greenhouse/relevant: HTTP Error 404: Not Found",
 "ashby/relevant: HTTP Error 404: Not Found",
-"lever/relevant: HTTP Error 404: Not Found"
+"lever/relevant: HTTP Error 404: Not Found",
+"greenhouse/relevant-healthcare: HTTP Error 404: Not Found",
+"ashby/relevant-healthcare: HTTP Error 404: Not Found",
+"lever/relevant-healthcare: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -18152,14 +18082,14 @@
 "swe_flag": false,
 "errors": [
 "ashby/essentialai: HTTP Error 404: Not Found",
-"greenhouse/essentialai: HTTP Error 404: Not Found",
-"lever/essentialai: HTTP Error 404: Not Found",
 "greenhouse/ashbyhq: HTTP Error 404: Not Found",
 "ashby/ashbyhq: HTTP Error 404: Not Found",
 "lever/ashbyhq: HTTP Error 404: Not Found",
 "greenhouse/essential-ai: HTTP Error 404: Not Found",
 "ashby/essential-ai: HTTP Error 404: Not Found",
-"lever/essential-ai: HTTP Error 404: Not Found"
+"lever/essential-ai: HTTP Error 404: Not Found",
+"greenhouse/essentialai: HTTP Error 404: Not Found",
+"lever/essentialai: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 },
@@ -18173,9 +18103,6 @@
 "swe_flag": true,
 "page_error": "HTTP Error 403: Forbidden",
 "errors": [
-"greenhouse/academia-edu: HTTP Error 404: Not Found",
-"ashby/academia-edu: HTTP Error 404: Not Found",
-"lever/academia-edu: HTTP Error 404: Not Found",
 "greenhouse/academia: HTTP Error 404: Not Found"
 ],
 "status": "ok",
@@ -18301,12 +18228,12 @@
 "city": "Columbus",
 "swe_flag": false,
 "errors": [
-"greenhouse/bbilogistics: HTTP Error 404: Not Found",
-"ashby/bbilogistics: HTTP Error 404: Not Found",
-"lever/bbilogistics: HTTP Error 404: Not Found",
 "greenhouse/bbi-logistics: HTTP Error 404: Not Found",
 "ashby/bbi-logistics: HTTP Error 404: Not Found",
-"lever/bbi-logistics: HTTP Error 404: Not Found"
+"lever/bbi-logistics: HTTP Error 404: Not Found",
+"greenhouse/bbilogistics: HTTP Error 404: Not Found",
+"ashby/bbilogistics: HTTP Error 404: Not Found",
+"lever/bbilogistics: HTTP Error 404: Not Found"
 ],
 "status": "unresolved"
 }
